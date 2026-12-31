@@ -1,0 +1,27 @@
+# made by the build
+.venv/
+build/
+dist/
+installer/
+__pycache__/
+.pytest_cache/
+# never online: they show a game account or belong to one player
+tests/pictures/
+tests/offline/
+tests/out_*
+bot.py
+bot_log.txt
+bot_*.png
+*stuck*.png
+*carnival*.csv
+/naruto_config.txt
+settings.json*
+routines.json
+state_*.json
+backups/
+logs/
+pictures/
+*.log
+TODO_after_app.md
+# words that must never be in the app, one per line; tools/build_core.py and the tests look for them
+private_names.txt

@@ -1,0 +1,8162 @@
+{
+"features": {
+"recharge": {
+"title": "Recharge freebies",
+"group": "Dailies",
+"parts": [
+[
+"daily_recharge",
+[
+"recharge.icon_recharge",
+"recharge.tab_text",
+"recharge.free",
+"recharge.treasures"
+]
+]
+]
+},
+"benefits": {
+"title": "Benefits",
+"group": "Dailies",
+"parts": [
+[
+"daily_benefits",
+[
+"benefits.icon_benefits",
+"benefits.tab_daily_sign",
+"benefits.claim_golds",
+"benefits.tab_deluxe_gift",
+"benefits.treasures",
+"benefits.tab_sign_in_fund",
+"benefits.claim_golds_2"
+]
+]
+]
+},
+"cumrecharge": {
+"title": "Cumulative Recharge treasure",
+"group": "Dailies",
+"parts": [
+[
+"daily_cumrecharge",
+[
+"cumrecharge.icon_cumulative",
+"cumrecharge.tab_1st_recharge",
+"cumrecharge.treasures"
+]
+]
+]
+},
+"trials2": {
+"title": "Path of Trials",
+"group": "Dailies",
+"parts": [
+[
+"daily_trials2",
+[
+"trials2.icon_path_of_trials",
+"trials2.press_found",
+"trials2.close_reward",
+"trials2.press_found_2"
+]
+],
+[
+"_trials_page",
+[
+"trials_page.back",
+"trials_page.icon_path_of_trials",
+"trials_page.open_d_trials"
+]
+],
+[
+"_trial_story",
+[
+"trial_story.press_challenge",
+"trial_story.press_challenge_2",
+"trial_story.tap_background",
+"trial_story.press_confirm",
+"trial_story.press_background_battle",
+"trial_story.press_confirm_2"
+]
+],
+[
+"beast_guard",
+[
+"beast_guard.tap_beast_cancel"
+]
+],
+[
+"select_bubble_beast",
+[
+"select_bubble_beast.tap_beast_button",
+"select_bubble_beast.swipe",
+"select_bubble_beast.wait",
+"select_bubble_beast.tap_found",
+"select_bubble_beast.tap_found_2"
+]
+],
+[
+"_cultivation_from_trip",
+[
+"cultivation_from_trip.tap_trial_cards",
+"cultivation_from_trip.tap_floor_challenge",
+"cultivation_from_trip.tap_prebattle_challenge"
+]
+],
+[
+"_recruit_tab",
+[
+"recruit_tab.treasures",
+"recruit_tab.press_found",
+"recruit_tab.treasures_2"
+]
+],
+[
+"_trial_recruit",
+[
+"trial_recruit.tap_x10",
+"trial_recruit.tap_d_blank",
+"trial_recruit.press_confirm",
+"trial_recruit.back",
+"trial_recruit.close_reward"
+]
+],
+[
+"_trial_friends",
+[
+"trial_friends.press_quick_claim",
+"trial_friends.close_reward",
+"trial_friends.treasures",
+"trial_friends.tap_1710_125"
+]
+],
+[
+"_renegade_here",
+[
+"renegade_here.press_challenge",
+"renegade_here.tap_1700_1000",
+"renegade_here.tap_beast_cancel",
+"renegade_here.skip",
+"renegade_here.tap_d_blank",
+"renegade_here.tap_rankings",
+"renegade_here.claim_golds",
+"renegade_here.treasures"
+]
+],
+[
+"_claim_rankings",
+[
+"claim_rankings.tap_found",
+"claim_rankings.back",
+"claim_rankings.close_reward"
+]
+],
+[
+"_claim_badged_tabs",
+[
+"claim_badged_tabs.tap_found",
+"claim_badged_tabs.claim_golds",
+"claim_badged_tabs.treasures"
+]
+],
+[
+"_market_buy",
+[
+"market_buy.tap_found",
+"market_buy.close_reward",
+"market_buy.back"
+]
+],
+[
+"_market_scroll",
+[
+"market_scroll.swipe"
+]
+],
+[
+"_market_here",
+[
+"market_here.press_free_refill",
+"market_here.press_refill"
+]
+],
+[
+"_sweep_all",
+[
+"sweep_all.press_sweep_all",
+"sweep_all.tap_d_blank",
+"sweep_all.close_reward"
+]
+],
+[
+"_trials_scroll_top",
+[
+"trials_scroll_top.swipe"
+]
+],
+[
+"_trials_claim",
+[
+"trials_claim.press_found",
+"trials_claim.back",
+"trials_claim.close_reward"
+]
+],
+[
+"_trials_scroll_down",
+[
+"trials_scroll_down.swipe"
+]
+],
+[
+"_trials_buy",
+[
+"trials_buy.press_found",
+"trials_buy.back",
+"trials_buy.press_confirm",
+"trials_buy.close_reward"
+]
+],
+[
+"_trials_visit",
+[
+"trials_visit.treasures",
+"trials_visit.treasures_2"
+]
+],
+[
+"_trials_claims",
+[
+"trials_claims.treasures"
+]
+],
+[
+"_trials_points",
+[
+"trials_points.tap_found",
+"trials_points.close_reward",
+"trials_points.tap_d_blank"
+]
+]
+]
+},
+"value": {
+"title": "Value Event",
+"group": "Dailies",
+"parts": [
+[
+"daily_value",
+[
+"value.icon_value_event",
+"value.tab_fortune_voucher",
+"value.treasures",
+"value.tab_special_pack",
+"value.free",
+"value.icon_value_event_2",
+"value.tab_lovebird"
+]
+],
+[
+"_open_packs",
+[
+"open_packs.tap_found",
+"open_packs.back"
+]
+],
+[
+"_lovebird_packs",
+[
+"lovebird_packs.press_found",
+"lovebird_packs.close_reward",
+"lovebird_packs.press_found_2",
+"lovebird_packs.back",
+"lovebird_packs.press_found_3",
+"lovebird_packs.close_reward_2"
+]
+]
+]
+},
+"autoplay": {
+"title": "Autoplay Earnings",
+"group": "Dailies",
+"parts": [
+[
+"daily_autoplay",
+[
+"autoplay.icon_autoplay_earnings"
+]
+],
+[
+"_autoplay_page",
+[
+"autoplay_page.press_found",
+"autoplay_page.back",
+"autoplay_page.close_reward",
+"autoplay_page.treasures",
+"autoplay_page.treasures_2"
+]
+]
+]
+},
+"quickauto": {
+"title": "Quick Autoplay",
+"group": "Dailies",
+"parts": [
+[
+"daily_quickauto",
+[
+"quickauto.icon_quick_autoplay"
+]
+],
+[
+"_autoplay_page",
+[
+"autoplay_page.press_found",
+"autoplay_page.back",
+"autoplay_page.close_reward",
+"autoplay_page.treasures",
+"autoplay_page.treasures_2"
+]
+]
+]
+},
+"stage": {
+"title": "Stage reward",
+"group": "Dailies",
+"parts": [
+[
+"_stage_claim",
+[
+"stage_claim.wait",
+"stage_claim.tap_found",
+"stage_claim.close_reward",
+"stage_claim.back"
+]
+]
+]
+},
+"tasks2": {
+"title": "Tasks",
+"group": "Dailies",
+"parts": [
+[
+"_tasks_open",
+[
+"tasks_open.icon_tasks"
+]
+],
+[
+"_tasks_tab",
+[
+"tasks_tab.press_found"
+]
+],
+[
+"_tasks_top",
+[
+"tasks_top.swipe"
+]
+],
+[
+"_tasks_claim_top",
+[
+"tasks_claim_top.press_found",
+"tasks_claim_top.close_reward",
+"tasks_claim_top.back"
+]
+],
+[
+"_trial_friends",
+[
+"trial_friends.press_quick_claim",
+"trial_friends.close_reward",
+"trial_friends.treasures",
+"trial_friends.tap_1710_125"
+]
+],
+[
+"_renegade_here",
+[
+"renegade_here.press_challenge",
+"renegade_here.tap_1700_1000",
+"renegade_here.tap_beast_cancel",
+"renegade_here.skip",
+"renegade_here.tap_d_blank",
+"renegade_here.tap_rankings",
+"renegade_here.claim_golds",
+"renegade_here.treasures"
+]
+],
+[
+"_claim_rankings",
+[
+"claim_rankings.tap_found",
+"claim_rankings.back",
+"claim_rankings.close_reward"
+]
+],
+[
+"_claim_badged_tabs",
+[
+"claim_badged_tabs.tap_found",
+"claim_badged_tabs.claim_golds",
+"claim_badged_tabs.treasures"
+]
+],
+[
+"_market_buy",
+[
+"market_buy.tap_found",
+"market_buy.close_reward",
+"market_buy.back"
+]
+],
+[
+"_market_scroll",
+[
+"market_scroll.swipe"
+]
+],
+[
+"_market_here",
+[
+"market_here.press_free_refill",
+"market_here.press_refill"
+]
+],
+[
+"_recruit_x10",
+[
+"recruit_x10.tap_found",
+"recruit_x10.tap_1680_925",
+"recruit_x10.tap_d_blank",
+"recruit_x10.press_confirm",
+"recruit_x10.back",
+"recruit_x10.close_reward"
+]
+],
+[
+"_sweep_all",
+[
+"sweep_all.press_sweep_all",
+"sweep_all.tap_d_blank",
+"sweep_all.close_reward"
+]
+],
+[
+"_autoplay_page",
+[
+"autoplay_page.press_found",
+"autoplay_page.back",
+"autoplay_page.close_reward",
+"autoplay_page.treasures",
+"autoplay_page.treasures_2"
+]
+],
+[
+"_cultivation_from_trip",
+[
+"cultivation_from_trip.tap_trial_cards",
+"cultivation_from_trip.tap_floor_challenge",
+"cultivation_from_trip.tap_prebattle_challenge"
+]
+],
+[
+"beast_guard",
+[
+"beast_guard.tap_beast_cancel"
+]
+],
+[
+"select_bubble_beast",
+[
+"select_bubble_beast.tap_beast_button",
+"select_bubble_beast.swipe",
+"select_bubble_beast.wait",
+"select_bubble_beast.tap_found",
+"select_bubble_beast.tap_found_2"
+]
+],
+[
+"_trial_story",
+[
+"trial_story.press_challenge",
+"trial_story.press_challenge_2",
+"trial_story.tap_background",
+"trial_story.press_confirm",
+"trial_story.press_background_battle",
+"trial_story.press_confirm_2"
+]
+],
+[
+"_task_exam",
+[
+"task_exam.open_d_arena",
+"task_exam.tap_270_450",
+"task_exam.press_free_challenge",
+"task_exam.back",
+"task_exam.skip",
+"task_exam.close_reward"
+]
+],
+[
+"_dispatch_here",
+[
+"dispatch_here.press_claim_all",
+"dispatch_here.close_reward",
+"dispatch_here.press_dispatch",
+"dispatch_here.back",
+"dispatch_here.press_quick_select",
+"dispatch_here.tap_dispatch_select",
+"dispatch_here.tap_dispatch_send",
+"dispatch_here.back_2",
+"dispatch_here.back_3",
+"dispatch_here.back_4"
+]
+],
+[
+"_war_here",
+[
+"war_here.open_d_great_war"
+]
+],
+[
+"_war_march",
+[
+"war_march.tap_100_900",
+"war_march.swipe",
+"war_march.wait",
+"war_march.swipe_2",
+"war_march.wait_2",
+"war_march.tap_1200_735",
+"war_march.back",
+"war_march.tap_510_735",
+"war_march.tap_1730_935",
+"war_march.back_2",
+"war_march.press_found",
+"war_march.back_3",
+"war_march.tap_1825_590",
+"war_march.tap_120_945",
+"war_march.back_4"
+]
+],
+[
+"_war_mine_card",
+[
+"war_mine_card.swipe",
+"war_mine_card.wait",
+"war_mine_card.tap_found"
+]
+],
+[
+"_war_explore",
+[
+"war_explore.tap_1740_950",
+"war_explore.wait",
+"war_explore.tap_found",
+"war_explore.back",
+"war_explore.close_reward",
+"war_explore.back_2"
+]
+],
+[
+"_gear_open_lowest",
+[
+"gear_open_lowest.open_d_ninja",
+"gear_open_lowest.tap_gear_ninja_card",
+"gear_open_lowest.tap_found",
+"gear_open_lowest.press_develop",
+"gear_open_lowest.back"
+]
+],
+[
+"daily_gear",
+[
+"gear.tap_345_240",
+"gear.back",
+"gear.tap_1260_906",
+"gear.tap_1563_906",
+"gear.back_2",
+"gear.close_reward",
+"gear.tap_1710_125"
+]
+],
+[
+"_tasks_down",
+[
+"tasks_down.swipe"
+]
+],
+[
+"daily_tasks2",
+[
+"tasks2.press_found"
+]
+],
+[
+"_trials_visit",
+[
+"trials_visit.treasures",
+"trials_visit.treasures_2"
+]
+],
+[
+"_tasks_chests",
+[
+"tasks_chests.tap_found",
+"tasks_chests.close_reward",
+"tasks_chests.tap_d_blank"
+]
+]
+]
+},
+"village2": {
+"title": "Ninja Village",
+"group": "Dailies",
+"parts": [
+[
+"daily_village2",
+[
+"village2.icon_ninja_village",
+"village2.claim_sign_in",
+"village2.claim_golds",
+"village2.claim_golds_2"
+]
+],
+[
+"_village_tab",
+[
+"village_tab.tap_found",
+"village_tab.treasures",
+"village_tab.back"
+]
+],
+[
+"_village_tech",
+[
+"village_tech.tap_found"
+]
+],
+[
+"_donate",
+[
+"donate.tap_d_blank",
+"donate.tap_found",
+"donate.back",
+"donate.tap_1475_195"
+]
+],
+[
+"_village_settlement",
+[
+"village_settlement.press_donate"
+]
+],
+[
+"_village_open",
+[
+"village_open.tap_d_village"
+]
+],
+[
+"_village_invasion",
+[
+"village_invasion.tap_found",
+"village_invasion.tap_found_2",
+"village_invasion.tap_beast_cancel",
+"village_invasion.back",
+"village_invasion.press_found",
+"village_invasion.tap_d_blank",
+"village_invasion.press_quick_deploy",
+"village_invasion.press_challenge",
+"village_invasion.press_challenge_2"
+]
+],
+[
+"_village_hub",
+[
+"village_hub.tap_renegade_hub",
+"village_hub.tap_found",
+"village_hub.press_found",
+"village_hub.tap_hub_x"
+]
+],
+[
+"_hub_card",
+[
+"hub_card.press_found"
+]
+],
+[
+"_hub_pick",
+[
+"hub_pick.swipe",
+"hub_pick.swipe_2",
+"hub_pick.press_found",
+"hub_pick.press_confirm",
+"hub_pick.back",
+"hub_pick.close_reward"
+]
+]
+]
+},
+"adventure2": {
+"title": "Realm Adventure",
+"group": "Dailies",
+"parts": [
+[
+"_adventure_card",
+[
+"adventure_card.open_d_adventure",
+"adventure_card.press_found"
+]
+],
+[
+"_lost_tower_reward",
+[
+"lost_tower_reward.treasures",
+"lost_tower_reward.treasures_2",
+"lost_tower_reward.tap_today",
+"lost_tower_reward.close_reward",
+"lost_tower_reward.back",
+"lost_tower_reward.claim_golds"
+]
+],
+[
+"_renegade_treasure",
+[
+"renegade_treasure.tap_rankings",
+"renegade_treasure.treasures"
+]
+],
+[
+"_claim_rankings",
+[
+"claim_rankings.tap_found",
+"claim_rankings.back",
+"claim_rankings.close_reward"
+]
+],
+[
+"_wind_minute",
+[
+"wind_minute.tap_found",
+"wind_minute.tap_beast_cancel",
+"wind_minute.tap_cancel",
+"wind_minute.tap_continue",
+"wind_minute.tap_1780_1000",
+"wind_minute.press_challenge",
+"wind_minute.tap_d_blank"
+]
+]
+]
+},
+"ranked2": {
+"title": "Ranked battles",
+"group": "Dailies",
+"parts": [
+[
+"daily_ranked2",
+[
+"ranked2.open_d_ranked"
+]
+],
+[
+"_ranked_all",
+[
+"ranked_all.tap_d_blank",
+"ranked_all.tap_ranked_match",
+"ranked_all.skip",
+"ranked_all.back",
+"ranked_all.tap_d_blank_2"
+]
+],
+[
+"_ranked_rewards",
+[
+"ranked_rewards.tap_rewards",
+"ranked_rewards.claim_golds",
+"ranked_rewards.treasures",
+"ranked_rewards.treasures_2"
+]
+],
+[
+"_claim_badged_tabs",
+[
+"claim_badged_tabs.tap_found",
+"claim_badged_tabs.claim_golds",
+"claim_badged_tabs.treasures"
+]
+]
+]
+},
+"tower": {
+"title": "Cultivation Tower + world boss",
+"group": "Battles and loops",
+"parts": [
+[
+"open_pause_menu",
+[
+"open_pause_menu.tap_pause",
+"open_pause_menu.close_offer",
+"open_pause_menu.tap_clear_screen_tap"
+]
+],
+[
+"leave_tower_to_home",
+[
+"leave_tower_to_home.tap_exit",
+"leave_tower_to_home.close_offer",
+"leave_tower_to_home.tap_back",
+"leave_tower_to_home.close_offer_2",
+"leave_tower_to_home.tap_back_2",
+"leave_tower_to_home.close_offer_3"
+]
+],
+[
+"home_to_leaf_defense",
+[
+"home_to_leaf_defense.close_offer",
+"home_to_leaf_defense.tap_home_realm_adventure",
+"home_to_leaf_defense.tap_realm_next_page",
+"home_to_leaf_defense.tap_realm_leaf_defense"
+]
+],
+[
+"run_config_for",
+[
+"run_config_for.routine_own"
+]
+],
+[
+"leaf_defense_to_home",
+[
+"leaf_defense_to_home.tap_back",
+"leaf_defense_to_home.tap_back_2"
+]
+],
+[
+"home_to_tower_battle",
+[
+"home_to_tower_battle.tap_home_cultivation_trip",
+"home_to_tower_battle.tap_trial_cards",
+"home_to_tower_battle.tap_floor_challenge",
+"home_to_tower_battle.tap_prebattle_challenge"
+]
+],
+[
+"beast_guard",
+[
+"beast_guard.tap_beast_cancel"
+]
+],
+[
+"select_bubble_beast",
+[
+"select_bubble_beast.tap_beast_button",
+"select_bubble_beast.swipe",
+"select_bubble_beast.wait",
+"select_bubble_beast.tap_found",
+"select_bubble_beast.tap_found_2"
+]
+],
+[
+"mode_tower",
+[
+"tower.close_offer",
+"tower.routine_tower_config"
+]
+]
+]
+},
+"tworld": {
+"title": "Tsukuyomi World",
+"group": "Battles and loops",
+"parts": [
+[
+"mode_tworld",
+[
+"tworld.tap_beast_cancel",
+"tworld.tap_found",
+"tworld.tap_tw_refresh",
+"tworld.tap_lt_skip",
+"tworld.heroes",
+"tworld.tap_tw_blank",
+"tworld.tap_blood_again",
+"tworld.press_lt_prebattle_challenge",
+"tworld.press_tw_challenge"
+]
+],
+[
+"select_bubble_beast",
+[
+"select_bubble_beast.tap_beast_button",
+"select_bubble_beast.swipe",
+"select_bubble_beast.wait",
+"select_bubble_beast.tap_found",
+"select_bubble_beast.tap_found_2"
+]
+]
+]
+},
+"lost": {
+"title": "Lost Tower",
+"group": "Battles and loops",
+"parts": [
+[
+"mode_lost",
+[
+"lost.tap_lt_reminder_checkbox",
+"lost.tap_lt_reminder_confirm",
+"lost.tap_beast_cancel",
+"lost.tap_lt_claim_dismiss",
+"lost.tap_lt_skip",
+"lost.heroes",
+"lost.press_lt_prebattle_challenge",
+"lost.press_lt_challenge",
+"lost.tap_blood_next",
+"lost.tap_blood_again"
+]
+],
+[
+"select_bubble_beast",
+[
+"select_bubble_beast.tap_beast_button",
+"select_bubble_beast.swipe",
+"select_bubble_beast.wait",
+"select_bubble_beast.tap_found",
+"select_bubble_beast.tap_found_2"
+]
+]
+]
+},
+"blood": {
+"title": "Blood Clash",
+"group": "Battles and loops",
+"parts": [
+[
+"mode_blood",
+[
+"blood.tap_application_x",
+"blood.tap_beast_cancel",
+"blood.tap_beast_cancel_2",
+"blood.tap_back",
+"blood.heroes",
+"blood.tap_blood_next",
+"blood.tap_blood_again",
+"blood.press_blood_button"
+]
+]
+]
+},
+"weekly": {
+"title": "Weekly Assault",
+"group": "Battles and loops",
+"parts": [
+[
+"mode_weekly",
+[
+"weekly.tap_offer_x",
+"weekly.tap_application_x",
+"weekly.tap_beast_cancel",
+"weekly.routine_weekly_hero_config",
+"weekly.tap_weekly_next",
+"weekly.tap_weekly_click_out",
+"weekly.press_weekly_tap",
+"weekly.tap_weekly_click_out_2"
+]
+]
+]
+},
+"story": {
+"title": "Story",
+"group": "Battles and loops",
+"parts": [
+[
+"mode_story",
+[
+"story.routine_story_config",
+"story.close_offer"
+]
+]
+]
+},
+"home": {
+"title": "Getting back to the village",
+"group": "Used everywhere",
+"parts": [
+[
+"_to_village",
+[
+"to_village.tap_village_switch"
+]
+],
+[
+"go_home",
+[
+"go_home.close_offer",
+"go_home.tap_cancel",
+"go_home.press_background_battle",
+"go_home.tap_exit",
+"go_home.tap_confirm",
+"go_home.tap_d_blank",
+"go_home.tap_hub_x",
+"go_home.tap_exit_2",
+"go_home.tap_pause",
+"go_home.tap_found",
+"go_home.back",
+"go_home.tap_application_x",
+"go_home.tap_back",
+"go_home.back_2"
+]
+]
+]
+},
+"signin": {
+"title": "Sign-in only",
+"group": "Single parts",
+"parts": [
+[
+"daily_signin",
+[
+"signin.open_d_benefits",
+"signin.tap_120_124",
+"signin.claim_golds",
+"signin.tap_120_557",
+"signin.claim_golds_2"
+]
+],
+[
+"_benefit_tabs",
+[
+"benefit_tabs.tap_found",
+"benefit_tabs.tap_found_2",
+"benefit_tabs.close_reward",
+"benefit_tabs.tap_960_1040"
+]
+],
+[
+"_claim_here",
+[
+"claim_here.press_found",
+"claim_here.back",
+"claim_here.close_reward",
+"claim_here.treasures"
+]
+]
+]
+},
+"friends": {
+"title": "Friendship points",
+"group": "Single parts",
+"parts": [
+[
+"daily_friends",
+[
+"friends.open_d_friends",
+"friends.press_quick_claim",
+"friends.close_reward",
+"friends.tap_1710_125"
+]
+]
+]
+},
+"village": {
+"title": "Village sign-in and gifts",
+"group": "Single parts",
+"parts": [
+[
+"daily_village",
+[
+"village.open_d_village",
+"village.open_d_village_2",
+"village.tap_120_160",
+"village.claim_sign_in",
+"village.tap_120_400",
+"village.claim_golds",
+"village.tap_120_810",
+"village.tap_found",
+"village.tap_120_555",
+"village.press_donate"
+]
+],
+[
+"_gold_donate",
+[
+"gold_donate.tap_found",
+"gold_donate.tap_1475_195"
+]
+]
+]
+},
+"ninjawar": {
+"title": "Great Ninja War",
+"group": "Single parts",
+"parts": [
+[
+"daily_ninjawar",
+[
+"ninjawar.open_d_great_war"
+]
+],
+[
+"_war_explore",
+[
+"war_explore.tap_1740_950",
+"war_explore.wait",
+"war_explore.tap_found",
+"war_explore.back",
+"war_explore.close_reward",
+"war_explore.back_2"
+]
+],
+[
+"_war_march",
+[
+"war_march.tap_100_900",
+"war_march.swipe",
+"war_march.wait",
+"war_march.swipe_2",
+"war_march.wait_2",
+"war_march.tap_1200_735",
+"war_march.back",
+"war_march.tap_510_735",
+"war_march.tap_1730_935",
+"war_march.back_2",
+"war_march.press_found",
+"war_march.back_3",
+"war_march.tap_1825_590",
+"war_march.tap_120_945",
+"war_march.back_4"
+]
+],
+[
+"_war_mine_card",
+[
+"war_mine_card.swipe",
+"war_mine_card.wait",
+"war_mine_card.tap_found"
+]
+]
+]
+},
+"dispatch": {
+"title": "Task Dispatch",
+"group": "Single parts",
+"parts": [
+[
+"_open_tasks",
+[
+"open_tasks.open_d_tasks",
+"open_tasks.tap_92_180"
+]
+],
+[
+"_tasks_go",
+[
+"tasks_go.swipe",
+"tasks_go.wait",
+"tasks_go.tap_found",
+"tasks_go.swipe_2",
+"tasks_go.wait_2"
+]
+],
+[
+"_dispatch_here",
+[
+"dispatch_here.press_claim_all",
+"dispatch_here.close_reward",
+"dispatch_here.press_dispatch",
+"dispatch_here.back",
+"dispatch_here.press_quick_select",
+"dispatch_here.tap_dispatch_select",
+"dispatch_here.tap_dispatch_send",
+"dispatch_here.back_2",
+"dispatch_here.back_3",
+"dispatch_here.back_4"
+]
+]
+]
+},
+"recruit": {
+"title": "Recruiting",
+"group": "Single parts",
+"parts": [
+[
+"daily_recruit",
+[
+"recruit.open_d_recruit",
+"recruit.tap_200_520",
+"recruit.tap_found",
+"recruit.tap_d_blank",
+"recruit.press_confirm",
+"recruit.close_reward"
+]
+],
+[
+"_recruit_x10",
+[
+"recruit_x10.tap_found",
+"recruit_x10.tap_1680_925",
+"recruit_x10.tap_d_blank",
+"recruit_x10.press_confirm",
+"recruit_x10.back",
+"recruit_x10.close_reward"
+]
+]
+]
+},
+"exam": {
+"title": "Mid-Ninja Exam",
+"group": "Single parts",
+"parts": [
+[
+"daily_exam",
+[
+"exam.open_d_arena",
+"exam.tap_270_450",
+"exam.press_free_challenge",
+"exam.close_reward"
+]
+]
+]
+},
+"renegade": {
+"title": "Renegade Challenge",
+"group": "Single parts",
+"parts": [
+[
+"daily_renegade",
+[
+"renegade.open_d_adventure",
+"renegade.press_renegade_challenge"
+]
+],
+[
+"_renegade_here",
+[
+"renegade_here.press_challenge",
+"renegade_here.tap_1700_1000",
+"renegade_here.tap_beast_cancel",
+"renegade_here.skip",
+"renegade_here.tap_d_blank",
+"renegade_here.tap_rankings",
+"renegade_here.claim_golds",
+"renegade_here.treasures"
+]
+],
+[
+"_claim_rankings",
+[
+"claim_rankings.tap_found",
+"claim_rankings.back",
+"claim_rankings.close_reward"
+]
+],
+[
+"_claim_badged_tabs",
+[
+"claim_badged_tabs.tap_found",
+"claim_badged_tabs.claim_golds",
+"claim_badged_tabs.treasures"
+]
+]
+]
+},
+"wind": {
+"title": "Call of the Wind",
+"group": "Single parts",
+"parts": [
+[
+"daily_wind",
+[
+"wind.open_d_adventure",
+"wind.press_call_of_the_wind"
+]
+],
+[
+"_call_of_the_wind",
+[
+"call_of_the_wind.tap_1780_1000",
+"call_of_the_wind.press_challenge",
+"call_of_the_wind.press_cancel",
+"call_of_the_wind.tap_found",
+"call_of_the_wind.tap_d_blank",
+"call_of_the_wind.tap_d_blank_2"
+]
+]
+]
+},
+"assault": {
+"title": "Renegade Assault",
+"group": "Single parts",
+"parts": [
+[
+"daily_assault",
+[
+"assault.open_d_village",
+"assault.tap_590_820",
+"assault.press_challenge",
+"assault.press_quick_deploy",
+"assault.press_challenge_2",
+"assault.skip",
+"assault.press_next",
+"assault.tap_d_blank",
+"assault.press_challenge_3"
+]
+]
+]
+},
+"market": {
+"title": "Market",
+"group": "Single parts",
+"parts": [
+[
+"_open_tasks",
+[
+"open_tasks.open_d_tasks",
+"open_tasks.tap_92_180"
+]
+],
+[
+"_tasks_go",
+[
+"tasks_go.swipe",
+"tasks_go.wait",
+"tasks_go.tap_found",
+"tasks_go.swipe_2",
+"tasks_go.wait_2"
+]
+],
+[
+"_market_buy",
+[
+"market_buy.tap_found",
+"market_buy.close_reward",
+"market_buy.back"
+]
+],
+[
+"_market_scroll",
+[
+"market_scroll.swipe"
+]
+],
+[
+"_market_here",
+[
+"market_here.press_free_refill",
+"market_here.press_refill"
+]
+]
+]
+},
+"ranked": {
+"title": "Ranked battles (older version)",
+"group": "Single parts",
+"parts": [
+[
+"daily_ranked",
+[
+"ranked.open_d_ranked",
+"ranked.tap_1570_805",
+"ranked.skip",
+"ranked.tap_d_blank",
+"ranked.tap_1170_970",
+"ranked.claim_golds",
+"ranked.treasures"
+]
+],
+[
+"_claim_badged_tabs",
+[
+"claim_badged_tabs.tap_found",
+"claim_badged_tabs.claim_golds",
+"claim_badged_tabs.treasures"
+]
+]
+]
+},
+"gear": {
+"title": "Refine Sasuke's gear",
+"group": "Single parts",
+"parts": [
+[
+"_gear_open_lowest",
+[
+"gear_open_lowest.open_d_ninja",
+"gear_open_lowest.tap_gear_ninja_card",
+"gear_open_lowest.tap_found",
+"gear_open_lowest.press_develop",
+"gear_open_lowest.back"
+]
+],
+[
+"daily_gear",
+[
+"gear.tap_345_240",
+"gear.back",
+"gear.tap_1260_906",
+"gear.tap_1563_906",
+"gear.back_2",
+"gear.close_reward",
+"gear.tap_1710_125"
+]
+]
+]
+},
+"modes": {
+"title": "Adventure red marks",
+"group": "Single parts",
+"parts": [
+[
+"daily_modes",
+[
+"modes.open_d_adventure",
+"modes.press_found",
+"modes.treasures",
+"modes.tap_today",
+"modes.close_reward",
+"modes.press_sweep",
+"modes.press_confirm",
+"modes.close_reward_2",
+"modes.tap_found",
+"modes.close_reward_3",
+"modes.treasures_2",
+"modes.tap_found_2",
+"modes.press_challenge",
+"modes.tap_found_3",
+"modes.skip",
+"modes.tap_d_blank"
+]
+],
+[
+"_call_of_the_wind",
+[
+"call_of_the_wind.tap_1780_1000",
+"call_of_the_wind.press_challenge",
+"call_of_the_wind.press_cancel",
+"call_of_the_wind.tap_found",
+"call_of_the_wind.tap_d_blank",
+"call_of_the_wind.tap_d_blank_2"
+]
+],
+[
+"_sweep_all",
+[
+"sweep_all.press_sweep_all",
+"sweep_all.tap_d_blank",
+"sweep_all.close_reward"
+]
+],
+[
+"beast_guard",
+[
+"beast_guard.tap_beast_cancel"
+]
+],
+[
+"select_bubble_beast",
+[
+"select_bubble_beast.tap_beast_button",
+"select_bubble_beast.swipe",
+"select_bubble_beast.wait",
+"select_bubble_beast.tap_found",
+"select_bubble_beast.tap_found_2"
+]
+]
+]
+},
+"dailystory": {
+"title": "Ninja's Path, one fight",
+"group": "Single parts",
+"parts": [
+[
+"daily_story",
+[
+"story.tap_d_story",
+"story.tap_1746_960",
+"story.tap_d_fight_button",
+"story.press_background_battle"
+]
+]
+]
+},
+"dailytower": {
+"title": "Cultivation Trip, one fight",
+"group": "Single parts",
+"parts": [
+[
+"daily_tower",
+[
+"tower.tap_home_cultivation_trip"
+]
+],
+[
+"_cultivation_from_trip",
+[
+"cultivation_from_trip.tap_trial_cards",
+"cultivation_from_trip.tap_floor_challenge",
+"cultivation_from_trip.tap_prebattle_challenge"
+]
+],
+[
+"beast_guard",
+[
+"beast_guard.tap_beast_cancel"
+]
+],
+[
+"select_bubble_beast",
+[
+"select_bubble_beast.tap_beast_button",
+"select_bubble_beast.swipe",
+"select_bubble_beast.wait",
+"select_bubble_beast.tap_found",
+"select_bubble_beast.tap_found_2"
+]
+]
+]
+},
+"event": {
+"title": "Ninjutsu Pass event",
+"group": "Single parts",
+"parts": [
+[
+"daily_event",
+[
+"event.open_d_event",
+"event.press_carnival_pack",
+"event.press_free",
+"event.close_reward",
+"event.press_deluxe",
+"event.tap_found",
+"event.tap_d_blank",
+"event.back",
+"event.press_ninjutsu_pass",
+"event.tap_1680_178",
+"event.claim_golds",
+"event.tap_1400_178",
+"event.claim_golds_2",
+"event.treasures"
+]
+],
+[
+"_claim_badged_tabs",
+[
+"claim_badged_tabs.tap_found",
+"claim_badged_tabs.claim_golds",
+"claim_badged_tabs.treasures"
+]
+]
+]
+},
+"trials": {
+"title": "Path of Trials (older version)",
+"group": "Single parts",
+"parts": [
+[
+"daily_trials",
+[
+"trials.open_d_trials",
+"trials.tap_found",
+"trials.close_reward",
+"trials.tap_960_1040",
+"trials.tap_found_2",
+"trials.press_buy",
+"trials.press_confirm",
+"trials.close_reward_2",
+"trials.claim_golds",
+"trials.press_found",
+"trials.press_sweep_all",
+"trials.tap_d_blank",
+"trials.close_reward_3",
+"trials.tap_found_3",
+"trials.claim_golds_2"
+]
+],
+[
+"_training_fights",
+[
+"training_fights.tap_found",
+"training_fights.press_challenge",
+"training_fights.skip",
+"training_fights.tap_d_blank"
+]
+],
+[
+"_recruit_x10",
+[
+"recruit_x10.tap_found",
+"recruit_x10.tap_1680_925",
+"recruit_x10.tap_d_blank",
+"recruit_x10.press_confirm",
+"recruit_x10.back",
+"recruit_x10.close_reward"
+]
+]
+]
+},
+"tasks": {
+"title": "Tasks (older version)",
+"group": "Single parts",
+"parts": [
+[
+"_open_tasks",
+[
+"open_tasks.open_d_tasks",
+"open_tasks.tap_92_180"
+]
+],
+[
+"_tasks_claim",
+[
+"tasks_claim.swipe",
+"tasks_claim.tap_found",
+"tasks_claim.close_reward",
+"tasks_claim.tap_609_290",
+"tasks_claim.close_reward_2",
+"tasks_claim.treasures",
+"tasks_claim.tap_92_300",
+"tasks_claim.claim_golds",
+"tasks_claim.treasures_2"
+]
+],
+[
+"_tasks_remaining",
+[
+"tasks_remaining.swipe",
+"tasks_remaining.wait",
+"tasks_remaining.swipe_2",
+"tasks_remaining.wait_2",
+"tasks_remaining.press_found"
+]
+],
+[
+"_claim_here",
+[
+"claim_here.press_found",
+"claim_here.back",
+"claim_here.close_reward",
+"claim_here.treasures"
+]
+],
+[
+"_sweep_all",
+[
+"sweep_all.press_sweep_all",
+"sweep_all.tap_d_blank",
+"sweep_all.close_reward"
+]
+],
+[
+"_recruit_x10",
+[
+"recruit_x10.tap_found",
+"recruit_x10.tap_1680_925",
+"recruit_x10.tap_d_blank",
+"recruit_x10.press_confirm",
+"recruit_x10.back",
+"recruit_x10.close_reward"
+]
+],
+[
+"daily_ninjawar",
+[
+"ninjawar.open_d_great_war"
+]
+],
+[
+"_war_explore",
+[
+"war_explore.tap_1740_950",
+"war_explore.wait",
+"war_explore.tap_found",
+"war_explore.back",
+"war_explore.close_reward",
+"war_explore.back_2"
+]
+],
+[
+"_war_march",
+[
+"war_march.tap_100_900",
+"war_march.swipe",
+"war_march.wait",
+"war_march.swipe_2",
+"war_march.wait_2",
+"war_march.tap_1200_735",
+"war_march.back",
+"war_march.tap_510_735",
+"war_march.tap_1730_935",
+"war_march.back_2",
+"war_march.press_found",
+"war_march.back_3",
+"war_march.tap_1825_590",
+"war_march.tap_120_945",
+"war_march.back_4"
+]
+],
+[
+"_war_mine_card",
+[
+"war_mine_card.swipe",
+"war_mine_card.wait",
+"war_mine_card.tap_found"
+]
+],
+[
+"_task_has_go",
+[
+"task_has_go.swipe",
+"task_has_go.wait",
+"task_has_go.swipe_2",
+"task_has_go.wait_2"
+]
+]
+]
+},
+"badges": {
+"title": "Red mark sweep",
+"group": "Single parts",
+"parts": [
+[
+"daily_badges",
+[
+"badges.tap_found"
+]
+],
+[
+"_claim_here",
+[
+"claim_here.press_found",
+"claim_here.back",
+"claim_here.close_reward",
+"claim_here.treasures"
+]
+],
+[
+"_badge_dive",
+[
+"badge_dive.tap_found",
+"badge_dive.back",
+"badge_dive.back_2",
+"badge_dive.close_reward"
+]
+]
+]
+},
+"carnival": {
+"title": "Garden Carnival draws",
+"group": "Single parts",
+"parts": [
+[
+"daily_carnival",
+[
+"carnival.open_d_event",
+"carnival.tap_60_165",
+"carnival.tap_1087_972",
+"carnival.press_next_round",
+"carnival.close_reward",
+"carnival.wait",
+"carnival.tap_found",
+"carnival.back",
+"carnival.close_reward_2"
+]
+]
+]
+}
+},
+"functions": {
+"daily_recharge": "",
+"daily_benefits": "",
+"daily_cumrecharge": "",
+"daily_trials2": "",
+"_trials_page": "Back to the Path of Trials page",
+"_trial_story": "Task: Ninja's Path",
+"beast_guard": "Tailed Beast reminder",
+"select_bubble_beast": "Choose the Tailed Beast",
+"_cultivation_from_trip": "Start one Cultivation Trip fight",
+"_recruit_tab": "Recruitment: choose the tab",
+"_trial_recruit": "Task: recruiting",
+"_trial_friends": "Task: friendship points",
+"_renegade_here": "Renegade Challenge fights",
+"_claim_rankings": "Treasure on Rankings",
+"_claim_badged_tabs": "Tabs with a red mark",
+"_market_buy": "Market: buy an item",
+"_market_scroll": "Market: scroll the list",
+"_market_here": "Market: refill",
+"_sweep_all": "Ninja Training: Sweep All",
+"_trials_scroll_top": "Task list: scroll up",
+"_trials_claim": "Claim a finished task",
+"_trials_scroll_down": "Task list: scroll down",
+"_trials_buy": "Special Offer",
+"_trials_visit": "Every page opened by Go",
+"_trials_claims": "Last look for claims",
+"_trials_points": "Points rewards",
+"daily_value": "",
+"_open_packs": "Lovebird: open Packs",
+"_lovebird_packs": "Lovebird: the packs",
+"daily_autoplay": "",
+"_autoplay_page": "On the autoplay page",
+"daily_quickauto": "",
+"_stage_claim": "Stage reward",
+"_tasks_open": "Open Tasks",
+"_tasks_tab": "Tasks: Daily / Weekly tab",
+"_tasks_top": "Tasks: scroll up",
+"_tasks_claim_top": "Tasks: claim",
+"_recruit_x10": "Recruit ten at a time",
+"_task_exam": "Mid-Ninja Exam",
+"_dispatch_here": "Task Dispatch",
+"_war_here": "Open the Great Ninja War map",
+"_war_march": "Great Ninja War: search and march",
+"_war_mine_card": "Great Ninja War: find the mine",
+"_war_explore": "Great Ninja War: exploration",
+"_gear_open_lowest": "Gear: open the lowest piece",
+"daily_gear": "Gear: refine",
+"_tasks_down": "Tasks: scroll down",
+"daily_tasks2": "Do an unfinished task",
+"_tasks_chests": "Tasks: activity chests",
+"daily_village2": "Sign-in and gifts",
+"_village_tab": "Choose a village tab",
+"_village_tech": "Tech donation",
+"_donate": "Gold donation",
+"_village_settlement": "Settlement donation",
+"_village_open": "Open the Ninja Village page",
+"_village_invasion": "Rogue Ninja Invasion",
+"_village_hub": "Renegade Hub",
+"_hub_card": "Renegade Hub: next hub",
+"_hub_pick": "Renegade Hub: take one item",
+"_adventure_card": "Realm Adventure: open a card",
+"_lost_tower_reward": "Lost Tower reward",
+"_renegade_treasure": "Renegade treasure",
+"_wind_minute": "Call of the Wind, one minute",
+"daily_ranked2": "Open Ranked",
+"_ranked_all": "The fights",
+"_ranked_rewards": "The rewards",
+"open_pause_menu": "Open the pause menu",
+"leave_tower_to_home": "Leave the tower",
+"home_to_leaf_defense": "Go to Leaf Village Defense",
+"run_config_for": "At the world boss",
+"leaf_defense_to_home": "Leave Leaf Village Defense",
+"home_to_tower_battle": "Go back into the tower",
+"mode_tower": "",
+"mode_tworld": "",
+"mode_lost": "",
+"mode_blood": "",
+"mode_weekly": "",
+"mode_story": "",
+"_to_village": "From the fight view to the village",
+"go_home": "",
+"daily_signin": "",
+"_benefit_tabs": "Benefits: tabs with a red mark",
+"_claim_here": "Claim what is free on a page",
+"daily_friends": "",
+"daily_village": "",
+"_gold_donate": "Gold donation",
+"daily_ninjawar": "",
+"_open_tasks": "Open Tasks",
+"_tasks_go": "Find a task and press Go",
+"daily_recruit": "",
+"daily_exam": "",
+"daily_renegade": "",
+"daily_wind": "",
+"_call_of_the_wind": "Call of the Wind fights",
+"daily_assault": "",
+"daily_ranked": "",
+"daily_modes": "",
+"daily_story": "",
+"daily_tower": "",
+"daily_event": "",
+"daily_trials": "",
+"_training_fights": "Ninja Training fights",
+"_tasks_claim": "Claim finished tasks",
+"_tasks_remaining": "Unfinished tasks",
+"_task_has_go": "Scroll through the task list",
+"daily_badges": "",
+"_badge_dive": "Inside a page with red marks",
+"daily_carnival": ""
+},
+"orders": {
+"home_to_tower_battle": [
+"home_to_tower_battle.tap_home_cultivation_trip",
+"home_to_tower_battle.tap_trial_cards",
+"home_to_tower_battle.tap_floor_challenge",
+"home_to_tower_battle.tap_prebattle_challenge"
+],
+"leaf_defense_to_home": [
+"leaf_defense_to_home.tap_back",
+"leaf_defense_to_home.tap_back_2"
+],
+"home_to_leaf_defense": [
+"home_to_leaf_defense.close_offer",
+"home_to_leaf_defense.tap_home_realm_adventure",
+"home_to_leaf_defense.tap_realm_next_page",
+"home_to_leaf_defense.tap_realm_leaf_defense"
+],
+"leave_tower_to_home": [
+"leave_tower_to_home.tap_exit",
+"leave_tower_to_home.close_offer",
+"leave_tower_to_home.tap_back",
+"leave_tower_to_home.close_offer_2",
+"leave_tower_to_home.tap_back_2",
+"leave_tower_to_home.close_offer_3"
+]
+},
+"actions": {
+"run_config_for.routine_own": {
+"kind": "routine",
+"function": "run_config_for",
+"call": "run_cycle",
+"label": "Play the tap routine \"WB\" once",
+"features": [
+"tower"
+]
+},
+"leave_tower_to_home.tap_exit": {
+"kind": "tap",
+"note": "-> floor list",
+"wait": 3,
+"spot": [
+672,
+513
+],
+"function": "leave_tower_to_home",
+"call": "tap",
+"label": "Pause menu: Exit",
+"features": [
+"tower"
+]
+},
+"leave_tower_to_home.close_offer": {
+"kind": "offer",
+"function": "leave_tower_to_home",
+"call": "close_offer_popup",
+"label": "Close the special offer, if it shows",
+"features": [
+"tower"
+]
+},
+"leave_tower_to_home.tap_back": {
+"kind": "tap",
+"note": "-> Cultivation Trip card screen",
+"wait": 2,
+"spot": [
+50,
+45
+],
+"function": "leave_tower_to_home",
+"call": "tap",
+"label": "Tap the back arrow, top left",
+"features": [
+"tower"
+]
+},
+"leave_tower_to_home.close_offer_2": {
+"kind": "offer",
+"function": "leave_tower_to_home",
+"call": "close_offer_popup",
+"label": "Close the special offer, if it shows",
+"features": [
+"tower"
+]
+},
+"leave_tower_to_home.tap_back_2": {
+"kind": "tap",
+"note": "-> village",
+"wait": 3,
+"spot": [
+50,
+45
+],
+"function": "leave_tower_to_home",
+"call": "tap",
+"label": "Tap the back arrow again, to the village",
+"features": [
+"tower"
+]
+},
+"leave_tower_to_home.close_offer_3": {
+"kind": "offer",
+"function": "leave_tower_to_home",
+"call": "close_offer_popup",
+"label": "Close the special offer, if it shows",
+"features": [
+"tower"
+]
+},
+"home_to_leaf_defense.close_offer": {
+"kind": "offer",
+"function": "home_to_leaf_defense",
+"call": "close_offer_popup",
+"label": "Close the special offer, if it shows",
+"features": [
+"tower"
+]
+},
+"home_to_leaf_defense.tap_home_realm_adventure": {
+"kind": "tap",
+"note": "Realm Adventure (first page: Lost Tower, Ninja Training ...)",
+"wait": 3,
+"spot": [
+316,
+659
+],
+"function": "home_to_leaf_defense",
+"call": "tap",
+"label": "Village: Realm Adventure",
+"features": [
+"tower"
+]
+},
+"home_to_leaf_defense.tap_realm_next_page": {
+"kind": "tap",
+"note": "second page with Leaf Village Defense",
+"wait": 2.5,
+"spot": [
+1830,
+540
+],
+"function": "home_to_leaf_defense",
+"call": "tap",
+"label": "Next page of Realm Adventure",
+"features": [
+"tower"
+]
+},
+"home_to_leaf_defense.tap_realm_leaf_defense": {
+"kind": "tap",
+"note": "opens Leaf Village Defense",
+"wait": 3,
+"spot": [
+520,
+738
+],
+"function": "home_to_leaf_defense",
+"call": "tap",
+"label": "Open Leaf Village Defense",
+"features": [
+"tower"
+]
+},
+"leaf_defense_to_home.tap_back": {
+"kind": "tap",
+"note": "-> Realm Adventure map",
+"wait": 2,
+"spot": [
+50,
+45
+],
+"function": "leaf_defense_to_home",
+"call": "tap",
+"label": "Tap the back arrow, top left",
+"features": [
+"tower"
+]
+},
+"leaf_defense_to_home.tap_back_2": {
+"kind": "tap",
+"note": "-> village",
+"wait": 3,
+"spot": [
+50,
+45
+],
+"function": "leaf_defense_to_home",
+"call": "tap",
+"label": "Tap the back arrow again, to the village",
+"features": [
+"tower"
+]
+},
+"home_to_tower_battle.tap_home_cultivation_trip": {
+"kind": "tap",
+"wait": 3,
+"spot": [
+1385,
+738
+],
+"function": "home_to_tower_battle",
+"call": "tap",
+"label": "Village: Cultivation Trip",
+"features": [
+"tower"
+]
+},
+"home_to_tower_battle.tap_trial_cards": {
+"kind": "tap",
+"note": "-> floor list of the chosen trial",
+"wait": 3,
+"spot": [
+791,
+494
+],
+"function": "home_to_tower_battle",
+"call": "tap",
+"label": "Choose the trial card",
+"features": [
+"tower"
+]
+},
+"home_to_tower_battle.tap_floor_challenge": {
+"kind": "tap",
+"note": "-> Pre-Battle Preparation",
+"wait": 3,
+"spot": [
+1759,
+928
+],
+"function": "home_to_tower_battle",
+"call": "tap",
+"label": "Floor list: Challenge",
+"features": [
+"tower"
+]
+},
+"home_to_tower_battle.tap_prebattle_challenge": {
+"kind": "tap",
+"note": "-> VS screen -> battle",
+"wait": 6,
+"spot": [
+1746,
+949
+],
+"function": "home_to_tower_battle",
+"call": "tap",
+"label": "Pre-Battle: Challenge",
+"features": [
+"tower"
+]
+},
+"select_bubble_beast.tap_beast_button": {
+"kind": "tap",
+"wait": 2.5,
+"spot": [
+910,
+975
+],
+"function": "select_bubble_beast",
+"call": "tap",
+"label": "Open the Tailed Beast list",
+"features": [
+"trials2",
+"tasks2",
+"tower",
+"tworld",
+"lost",
+"modes",
+"dailytower"
+]
+},
+"select_bubble_beast.swipe": {
+"kind": "swipe",
+"ms": 900,
+"function": "select_bubble_beast",
+"call": "adb",
+"label": "Scroll the Tailed Beast list",
+"features": [
+"trials2",
+"tasks2",
+"tower",
+"tworld",
+"lost",
+"modes",
+"dailytower"
+]
+},
+"select_bubble_beast.wait": {
+"kind": "wait",
+"wait": 1.5,
+"function": "select_bubble_beast",
+"call": "time.sleep",
+"label": "Wait",
+"features": [
+"trials2",
+"tasks2",
+"tower",
+"tworld",
+"lost",
+"modes",
+"dailytower"
+]
+},
+"select_bubble_beast.tap_found": {
+"kind": "found",
+"wait": 2,
+"function": "select_bubble_beast",
+"call": "tap",
+"label": "Press Gear next to Bubble Technique",
+"features": [
+"trials2",
+"tasks2",
+"tower",
+"tworld",
+"lost",
+"modes",
+"dailytower"
+]
+},
+"select_bubble_beast.tap_found_2": {
+"kind": "found",
+"wait": 2,
+"function": "select_bubble_beast",
+"call": "tap",
+"label": "Close the Tailed Beast list with its X",
+"features": [
+"trials2",
+"tasks2",
+"tower",
+"tworld",
+"lost",
+"modes",
+"dailytower"
+]
+},
+"beast_guard.tap_beast_cancel": {
+"kind": "tap",
+"wait": 2,
+"spot": [
+828,
+725
+],
+"function": "beast_guard",
+"call": "tap",
+"label": "Tailed Beast reminder: Cancel",
+"features": [
+"trials2",
+"tasks2",
+"tower",
+"modes",
+"dailytower"
+]
+},
+"open_pause_menu.tap_pause": {
+"kind": "tap",
+"wait": 1.5,
+"spot": [
+144,
+900
+],
+"function": "open_pause_menu",
+"call": "tap",
+"label": "Press Pause",
+"features": [
+"tower"
+]
+},
+"open_pause_menu.close_offer": {
+"kind": "offer",
+"note": "a pop-up on top is why pause did nothing",
+"function": "open_pause_menu",
+"call": "close_offer_popup",
+"label": "Close the special offer, if it shows",
+"features": [
+"tower"
+]
+},
+"open_pause_menu.tap_clear_screen_tap": {
+"kind": "tap",
+"note": "Stage Failed -> 'Challenge Again'; Victory -> dismiss; battle -> nothing",
+"wait": 6,
+"spot": [
+960,
+895
+],
+"function": "open_pause_menu",
+"call": "tap",
+"label": "The menu did not open: tap the screen free",
+"features": [
+"tower"
+]
+},
+"to_village.tap_village_switch": {
+"kind": "tap",
+"wait": 2,
+"spot": [
+114,
+285
+],
+"function": "_to_village",
+"call": "tap",
+"label": "Fight view: switch to the village",
+"features": [
+"home"
+]
+},
+"go_home.close_offer": {
+"kind": "offer",
+"function": "go_home",
+"call": "close_offer_popup",
+"label": "Close the special offer, if it shows",
+"features": [
+"home"
+]
+},
+"go_home.tap_cancel": {
+"kind": "found",
+"wait": 1.5,
+"fallback": [
+830,
+685
+],
+"words": [
+"Cancel"
+],
+"function": "go_home",
+"call": "tap",
+"label": "\"Exit the game?\": Cancel",
+"features": [
+"home"
+]
+},
+"go_home.press_background_battle": {
+"kind": "found",
+"note": "story keeps running in the background, we go back to the village",
+"wait": 1.5,
+"words": [
+"Background Battle"
+],
+"function": "go_home",
+"call": "_tap_line",
+"label": "Pause menu: Background Battle (only for Ninja's Path)",
+"features": [
+"home"
+]
+},
+"go_home.tap_exit": {
+"kind": "found",
+"note": "the X icon above the \"Exit\" label",
+"wait": 1.5,
+"fallback": [
+638,
+510
+],
+"words": [
+"Exit"
+],
+"function": "go_home",
+"call": "tap",
+"label": "Pause menu: Exit",
+"features": [
+"home"
+]
+},
+"go_home.tap_confirm": {
+"kind": "found",
+"wait": 1.5,
+"fallback": [
+1090,
+720
+],
+"words": [
+"Confirm"
+],
+"function": "go_home",
+"call": "tap",
+"label": "\"Continue to exit?\": Confirm",
+"features": [
+"home"
+]
+},
+"go_home.tap_d_blank": {
+"kind": "tap",
+"wait": 1,
+"spot": [
+960,
+1000
+],
+"function": "go_home",
+"call": "tap",
+"label": "Tap the empty spot that closes a window",
+"features": [
+"home"
+]
+},
+"go_home.tap_hub_x": {
+"kind": "tap",
+"note": "Renegade Hub item window, on top of the war map: its X first",
+"wait": 1,
+"spot": [
+1484,
+200
+],
+"function": "go_home",
+"call": "tap",
+"label": "Close the Renegade Hub window with its X",
+"features": [
+"home"
+]
+},
+"go_home.tap_exit_2": {
+"kind": "tap",
+"wait": 2,
+"spot": [
+672,
+513
+],
+"function": "go_home",
+"call": "tap",
+"label": "Pause menu without words: Exit",
+"features": [
+"home"
+]
+},
+"go_home.tap_pause": {
+"kind": "tap",
+"note": "a fight is running: pause it (Exit comes next round)",
+"wait": 1,
+"spot": [
+144,
+900
+],
+"function": "go_home",
+"call": "tap",
+"label": "A fight is running: press Pause",
+"features": [
+"home"
+]
+},
+"go_home.tap_found": {
+"kind": "found",
+"wait": 2.5,
+"fallback": [
+500,
+929
+],
+"function": "go_home",
+"call": "tap",
+"label": "War map: its Back button",
+"features": [
+"home"
+]
+},
+"go_home.back": {
+"kind": "back",
+"note": "something on top of the map takes the taps",
+"wait": 1.5,
+"function": "go_home",
+"call": "_key_back",
+"label": "War map: Back key",
+"features": [
+"home"
+]
+},
+"go_home.tap_application_x": {
+"kind": "tap",
+"note": "Player Info dialog: close with its X (never Log Out)",
+"wait": 1,
+"spot": [
+1708,
+128
+],
+"function": "go_home",
+"call": "tap",
+"label": "Close a dialog with its X",
+"features": [
+"home"
+]
+},
+"go_home.tap_back": {
+"kind": "tap",
+"note": "some menus (Arena) ignore Android back: yellow arrow top-left",
+"wait": 1.5,
+"spot": [
+50,
+45
+],
+"function": "go_home",
+"call": "tap",
+"label": "Tap the back arrow, top left",
+"features": [
+"home"
+]
+},
+"go_home.back_2": {
+"kind": "back",
+"note": "closes dialogs / panels too",
+"wait": 1.5,
+"function": "go_home",
+"call": "_key_back",
+"label": "Any other page: Back key",
+"features": [
+"home"
+]
+},
+"open_tasks.open_d_tasks": {
+"kind": "open",
+"spot": [
+1185,
+960
+],
+"words": [
+"Refreshes"
+],
+"wait": 1.5,
+"function": "_open_tasks",
+"call": "_open",
+"label": "Village: Tasks",
+"features": [
+"dispatch",
+"market",
+"tasks"
+]
+},
+"open_tasks.tap_92_180": {
+"kind": "tap",
+"note": "Daily tab",
+"wait": 1,
+"spot": [
+92,
+180
+],
+"function": "_open_tasks",
+"call": "tap",
+"label": "Daily tab",
+"features": [
+"dispatch",
+"market",
+"tasks"
+]
+},
+"tasks_go.swipe": {
+"kind": "swipe",
+"ms": 300,
+"function": "_tasks_go",
+"call": "adb",
+"label": "Scroll the task list to the top",
+"features": [
+"dispatch",
+"market"
+]
+},
+"tasks_go.wait": {
+"kind": "wait",
+"wait": 1.5,
+"function": "_tasks_go",
+"call": "time.sleep",
+"label": "Wait",
+"features": [
+"dispatch",
+"market"
+]
+},
+"tasks_go.tap_found": {
+"kind": "found",
+"wait": 1.5,
+"function": "_tasks_go",
+"call": "tap",
+"label": "Press Go of the task",
+"features": [
+"dispatch",
+"market"
+]
+},
+"tasks_go.swipe_2": {
+"kind": "swipe",
+"spot": [
+850,
+950
+],
+"to": [
+850,
+500
+],
+"ms": 600,
+"function": "_tasks_go",
+"call": "adb",
+"label": "Scroll the task list down",
+"features": [
+"dispatch",
+"market"
+]
+},
+"tasks_go.wait_2": {
+"kind": "wait",
+"wait": 1.5,
+"function": "_tasks_go",
+"call": "time.sleep",
+"label": "Wait",
+"features": [
+"dispatch",
+"market"
+]
+},
+"signin.open_d_benefits": {
+"kind": "open",
+"spot": [
+1365,
+150
+],
+"words": [
+"Daily Sign"
+],
+"wait": 1.5,
+"function": "daily_signin",
+"call": "_open",
+"label": "Village: Benefits",
+"features": [
+"signin"
+]
+},
+"signin.tap_120_124": {
+"kind": "tap",
+"note": "Daily Sign-In: today's square has a gold Claim",
+"wait": 1.2,
+"spot": [
+120,
+124
+],
+"function": "daily_signin",
+"call": "tap",
+"label": "Daily Sign-In tab",
+"features": [
+"signin"
+]
+},
+"signin.claim_golds": {
+"kind": "claim",
+"words": [
+"Claim"
+],
+"function": "daily_signin",
+"call": "_claim_golds",
+"label": "Press every gold \"Claim\" button",
+"features": [
+"signin"
+]
+},
+"signin.tap_120_557": {
+"kind": "tap",
+"note": "Sign-In Fund: free (Global Benefits) row has a gold Claim",
+"wait": 1.2,
+"spot": [
+120,
+557
+],
+"function": "daily_signin",
+"call": "tap",
+"label": "Sign-In Fund tab",
+"features": [
+"signin"
+]
+},
+"signin.claim_golds_2": {
+"kind": "claim",
+"words": [
+"Claim"
+],
+"function": "daily_signin",
+"call": "_claim_golds",
+"label": "Press every gold \"Claim\" button",
+"features": [
+"signin"
+]
+},
+"benefit_tabs.tap_found": {
+"kind": "found",
+"wait": 1.2,
+"function": "_benefit_tabs",
+"call": "tap",
+"label": "Open a tab with a red mark",
+"features": [
+"signin"
+]
+},
+"benefit_tabs.tap_found_2": {
+"kind": "found",
+"wait": 1,
+"function": "_benefit_tabs",
+"call": "tap",
+"label": "Tap the treasure chest",
+"features": [
+"signin"
+]
+},
+"benefit_tabs.close_reward": {
+"kind": "close",
+"function": "_benefit_tabs",
+"call": "_dismiss",
+"label": "Close the reward window, if there is one",
+"features": [
+"signin"
+]
+},
+"benefit_tabs.tap_960_1040": {
+"kind": "tap",
+"note": "close an item-info pop-up if it was not claimable",
+"wait": 0.5,
+"spot": [
+960,
+1040
+],
+"function": "_benefit_tabs",
+"call": "tap",
+"label": "Close an info window",
+"features": [
+"signin"
+]
+},
+"friends.open_d_friends": {
+"kind": "open",
+"spot": [
+815,
+1030
+],
+"words": [
+"Quick Claim"
+],
+"wait": 1.5,
+"function": "daily_friends",
+"call": "_open",
+"label": "Village: Friends",
+"features": [
+"friends"
+]
+},
+"friends.press_quick_claim": {
+"kind": "found",
+"note": "claim + send friendship points",
+"wait": 1.2,
+"words": [
+"Quick Claim"
+],
+"function": "daily_friends",
+"call": "_tap_line",
+"label": "Press \"Quick Claim\"",
+"features": [
+"friends"
+]
+},
+"friends.close_reward": {
+"kind": "close",
+"function": "daily_friends",
+"call": "_dismiss",
+"label": "Close the reward window, if there is one",
+"features": [
+"friends"
+]
+},
+"friends.tap_1710_125": {
+"kind": "tap",
+"note": "close Friends with its X",
+"wait": 1,
+"spot": [
+1710,
+125
+],
+"function": "daily_friends",
+"call": "tap",
+"label": "Close Friends with its X",
+"features": [
+"friends"
+]
+},
+"village.open_d_village": {
+"kind": "open",
+"spot": [
+830,
+400
+],
+"words": [
+"Village Notice"
+],
+"wait": 1.5,
+"function": "daily_village",
+"call": "_open",
+"label": "Village: Ninja Village",
+"features": [
+"village"
+]
+},
+"village.open_d_village_2": {
+"kind": "open",
+"spot": [
+830,
+400
+],
+"words": [
+"Details"
+],
+"wait": 1.5,
+"function": "daily_village",
+"call": "_open",
+"label": "Village: Ninja Village, second try",
+"features": [
+"village"
+]
+},
+"village.tap_120_160": {
+"kind": "tap",
+"note": "Details tab (Daily Sign-In is on it)",
+"wait": 1.2,
+"spot": [
+120,
+160
+],
+"function": "daily_village",
+"call": "tap",
+"label": "Details tab",
+"features": [
+"village"
+]
+},
+"village.claim_sign_in": {
+"kind": "claim",
+"words": [
+"Sign In"
+],
+"function": "daily_village",
+"call": "_claim_golds",
+"label": "Press every gold \"Sign In\" button",
+"features": [
+"village"
+]
+},
+"village.tap_120_400": {
+"kind": "tap",
+"note": "Gift tab",
+"wait": 1.2,
+"spot": [
+120,
+400
+],
+"function": "daily_village",
+"call": "tap",
+"label": "Gift tab",
+"features": [
+"village"
+]
+},
+"village.claim_golds": {
+"kind": "claim",
+"words": [
+"Claim"
+],
+"function": "daily_village",
+"call": "_claim_golds",
+"label": "Press every gold \"Claim\" button",
+"features": [
+"village"
+]
+},
+"village.tap_120_810": {
+"kind": "tap",
+"wait": 1.5,
+"spot": [
+120,
+810
+],
+"function": "daily_village",
+"call": "tap",
+"label": "Tech tab",
+"features": [
+"village"
+]
+},
+"village.tap_found": {
+"kind": "found",
+"wait": 1.2,
+"function": "daily_village",
+"call": "tap",
+"label": "Tech: open a donation",
+"features": [
+"village"
+]
+},
+"village.tap_120_555": {
+"kind": "tap",
+"wait": 1.5,
+"spot": [
+120,
+555
+],
+"function": "daily_village",
+"call": "tap",
+"label": "Settlement tab",
+"features": [
+"village"
+]
+},
+"village.press_donate": {
+"kind": "found",
+"wait": 1.2,
+"words": [
+"Donate"
+],
+"function": "daily_village",
+"call": "_tap_line",
+"label": "Press \"Donate\"",
+"features": [
+"village"
+]
+},
+"gold_donate.tap_found": {
+"kind": "found",
+"wait": 1,
+"function": "_gold_donate",
+"call": "tap",
+"label": "Press the gold donation button",
+"features": [
+"village"
+]
+},
+"gold_donate.tap_1475_195": {
+"kind": "tap",
+"note": "close the dialog with its X",
+"wait": 1,
+"spot": [
+1475,
+195
+],
+"function": "_gold_donate",
+"call": "tap",
+"label": "Close the donation window with its X",
+"features": [
+"village"
+]
+},
+"ninjawar.open_d_great_war": {
+"kind": "open",
+"spot": [
+470,
+860
+],
+"words": [
+"Explore"
+],
+"wait": 3,
+"function": "daily_ninjawar",
+"call": "_open",
+"label": "Village: Great Ninja War",
+"features": [
+"ninjawar",
+"tasks"
+]
+},
+"dispatch_here.press_claim_all": {
+"kind": "found",
+"wait": 1.5,
+"words": [
+"Claim All"
+],
+"function": "_dispatch_here",
+"call": "_tap_line",
+"label": "Press \"Claim All\"",
+"features": [
+"tasks2",
+"dispatch"
+]
+},
+"dispatch_here.close_reward": {
+"kind": "close",
+"function": "_dispatch_here",
+"call": "_dismiss",
+"label": "Close the reward window, if there is one",
+"features": [
+"tasks2",
+"dispatch"
+]
+},
+"dispatch_here.press_dispatch": {
+"kind": "found",
+"wait": 1.2,
+"words": [
+"Dispatch"
+],
+"function": "_dispatch_here",
+"call": "_tap_line",
+"label": "Press \"Dispatch\"",
+"features": [
+"tasks2",
+"dispatch"
+]
+},
+"dispatch_here.back": {
+"kind": "back",
+"wait": 1,
+"function": "_dispatch_here",
+"call": "_key_back",
+"label": "Press Back, nothing left to send",
+"features": [
+"tasks2",
+"dispatch"
+]
+},
+"dispatch_here.press_quick_select": {
+"kind": "found",
+"wait": 1.5,
+"words": [
+"Quick Select"
+],
+"function": "_dispatch_here",
+"call": "_tap_line",
+"label": "Press \"Quick Select\"",
+"features": [
+"tasks2",
+"dispatch"
+]
+},
+"dispatch_here.tap_dispatch_select": {
+"kind": "tap",
+"wait": 1.5,
+"spot": [
+318,
+903
+],
+"function": "_dispatch_here",
+"call": "tap",
+"label": "Quick Select",
+"features": [
+"tasks2",
+"dispatch"
+]
+},
+"dispatch_here.tap_dispatch_send": {
+"kind": "tap",
+"wait": 1.2,
+"spot": [
+615,
+903
+],
+"function": "_dispatch_here",
+"call": "tap",
+"label": "Dispatch",
+"features": [
+"tasks2",
+"dispatch"
+]
+},
+"dispatch_here.back_2": {
+"kind": "back",
+"note": "out of Intel: never buy more",
+"wait": 1,
+"function": "_dispatch_here",
+"call": "_key_back",
+"label": "Press Back, out of Intel",
+"features": [
+"tasks2",
+"dispatch"
+]
+},
+"dispatch_here.back_3": {
+"kind": "back",
+"wait": 1,
+"function": "_dispatch_here",
+"call": "_key_back",
+"label": "Press Back",
+"features": [
+"tasks2",
+"dispatch"
+]
+},
+"dispatch_here.back_4": {
+"kind": "back",
+"wait": 1,
+"function": "_dispatch_here",
+"call": "_key_back",
+"label": "Press Back",
+"features": [
+"tasks2",
+"dispatch"
+]
+},
+"recruit.open_d_recruit": {
+"kind": "open",
+"spot": [
+830,
+690
+],
+"words": [
+"Recruitment"
+],
+"wait": 1.5,
+"function": "daily_recruit",
+"call": "_open",
+"label": "Village: Recruitment",
+"features": [
+"recruit"
+]
+},
+"recruit.tap_200_520": {
+"kind": "tap",
+"note": "Friendship Recruitment tab (OCR can't read its fancy label)",
+"wait": 1.2,
+"spot": [
+200,
+520
+],
+"function": "daily_recruit",
+"call": "tap",
+"label": "Friendship Recruitment tab",
+"features": [
+"recruit"
+]
+},
+"recruit.tap_found": {
+"kind": "found",
+"note": "Recruit x1 (then the same button on the result screen)",
+"wait": 4,
+"fallback": [
+610,
+990
+],
+"function": "daily_recruit",
+"call": "tap",
+"label": "Recruit x1",
+"features": [
+"recruit"
+]
+},
+"recruit.tap_d_blank": {
+"kind": "tap",
+"note": "skip the card flip",
+"wait": 1.2,
+"spot": [
+960,
+1000
+],
+"function": "daily_recruit",
+"call": "tap",
+"label": "Skip the card flip",
+"features": [
+"recruit"
+]
+},
+"recruit.press_confirm": {
+"kind": "found",
+"wait": 1.2,
+"words": [
+"Confirm"
+],
+"function": "daily_recruit",
+"call": "_tap_line",
+"label": "Press \"Confirm\"",
+"features": [
+"recruit"
+]
+},
+"recruit.close_reward": {
+"kind": "close",
+"function": "daily_recruit",
+"call": "_dismiss",
+"label": "Close the reward window, if there is one",
+"features": [
+"recruit"
+]
+},
+"exam.open_d_arena": {
+"kind": "open",
+"spot": [
+480,
+510
+],
+"words": [
+"Mid-Ninja Exam"
+],
+"wait": 1.5,
+"function": "daily_exam",
+"call": "_open",
+"label": "Village: Arena",
+"features": [
+"exam"
+]
+},
+"exam.tap_270_450": {
+"kind": "tap",
+"note": "Mid-Ninja Exam",
+"wait": 1.5,
+"spot": [
+270,
+450
+],
+"function": "daily_exam",
+"call": "tap",
+"label": "Mid-Ninja Exam card",
+"features": [
+"exam"
+]
+},
+"exam.press_free_challenge": {
+"kind": "found",
+"wait": 2,
+"words": [
+"Free Challenge"
+],
+"function": "daily_exam",
+"call": "_tap_line",
+"label": "Press \"Free Challenge\"",
+"features": [
+"exam"
+]
+},
+"exam.close_reward": {
+"kind": "close",
+"function": "daily_exam",
+"call": "_dismiss",
+"label": "Close the reward window, if there is one",
+"features": [
+"exam"
+]
+},
+"renegade.open_d_adventure": {
+"kind": "open",
+"note": "Adventure screen -> Renegade Challenge card",
+"spot": [
+295,
+620
+],
+"words": [
+"Lost Tower"
+],
+"wait": 1.5,
+"function": "daily_renegade",
+"call": "_open",
+"label": "Village: Realm Adventure",
+"features": [
+"renegade"
+]
+},
+"renegade.press_renegade_challenge": {
+"kind": "found",
+"wait": 0.5,
+"words": [
+"Renegade Challenge"
+],
+"function": "daily_renegade",
+"call": "_tap_line",
+"label": "Press \"Renegade Challenge\"",
+"features": [
+"renegade"
+]
+},
+"claim_rankings.tap_found": {
+"kind": "found",
+"wait": 1.2,
+"function": "_claim_rankings",
+"call": "tap",
+"label": "Tap a ninja treasure",
+"features": [
+"trials2",
+"tasks2",
+"adventure2",
+"renegade"
+]
+},
+"claim_rankings.back": {
+"kind": "back",
+"wait": 1,
+"function": "_claim_rankings",
+"call": "_key_back",
+"label": "Press Back",
+"features": [
+"trials2",
+"tasks2",
+"adventure2",
+"renegade"
+]
+},
+"claim_rankings.close_reward": {
+"kind": "close",
+"function": "_claim_rankings",
+"call": "_dismiss",
+"label": "Close the reward window, if there is one",
+"features": [
+"trials2",
+"tasks2",
+"adventure2",
+"renegade"
+]
+},
+"renegade_here.press_challenge": {
+"kind": "found",
+"note": "-> Preparation",
+"wait": 0.5,
+"words": [
+"Challenge"
+],
+"function": "_renegade_here",
+"call": "_tap_line",
+"label": "Press Challenge",
+"features": [
+"trials2",
+"tasks2",
+"renegade"
+]
+},
+"renegade_here.tap_1700_1000": {
+"kind": "tap",
+"note": "Challenge -> fight (auto)",
+"wait": 1,
+"spot": [
+1700,
+1000
+],
+"function": "_renegade_here",
+"call": "tap",
+"label": "Preparation: Challenge",
+"features": [
+"trials2",
+"tasks2",
+"renegade"
+]
+},
+"renegade_here.tap_beast_cancel": {
+"kind": "tap",
+"wait": 1,
+"spot": [
+828,
+725
+],
+"function": "_renegade_here",
+"call": "tap",
+"label": "Tailed Beast reminder: Cancel",
+"features": [
+"trials2",
+"tasks2",
+"renegade"
+]
+},
+"renegade_here.skip": {
+"kind": "skip",
+"function": "_renegade_here",
+"call": "_try_skip",
+"label": "Press Skip as soon as it shows",
+"features": [
+"trials2",
+"tasks2",
+"renegade"
+]
+},
+"renegade_here.tap_d_blank": {
+"kind": "tap",
+"wait": 0.8,
+"spot": [
+960,
+1000
+],
+"function": "_renegade_here",
+"call": "tap",
+"label": "Tap the empty spot that closes a window",
+"features": [
+"trials2",
+"tasks2",
+"renegade"
+]
+},
+"renegade_here.tap_rankings": {
+"kind": "found",
+"wait": 1,
+"words": [
+"Rankings"
+],
+"function": "_renegade_here",
+"call": "tap",
+"label": "Open Rankings",
+"features": [
+"trials2",
+"tasks2",
+"renegade"
+]
+},
+"renegade_here.claim_golds": {
+"kind": "claim",
+"words": [
+"Claim"
+],
+"function": "_renegade_here",
+"call": "_claim_golds",
+"label": "Press every gold \"Claim\" button",
+"features": [
+"trials2",
+"tasks2",
+"renegade"
+]
+},
+"renegade_here.treasures": {
+"kind": "chests",
+"function": "_renegade_here",
+"call": "_claim_chests",
+"label": "Tap the treasures and chests that can be claimed",
+"features": [
+"trials2",
+"tasks2",
+"renegade"
+]
+},
+"story.tap_d_story": {
+"kind": "tap",
+"wait": 1.5,
+"spot": [
+1770,
+870
+],
+"function": "daily_story",
+"call": "tap",
+"label": "Village: Ninja's Path",
+"features": [
+"dailystory"
+]
+},
+"story.tap_1746_960": {
+"kind": "tap",
+"note": "Challenge (story fights chain on by themselves)",
+"wait": 1.5,
+"spot": [
+1746,
+960
+],
+"function": "daily_story",
+"call": "tap",
+"label": "Press Challenge",
+"features": [
+"dailystory"
+]
+},
+"story.tap_d_fight_button": {
+"kind": "tap",
+"note": "Background Battle: the story keeps going and we're back home",
+"wait": 2,
+"spot": [
+459,
+890
+],
+"function": "daily_story",
+"call": "tap",
+"label": "Press Background Battle",
+"features": [
+"dailystory"
+]
+},
+"story.press_background_battle": {
+"kind": "found",
+"wait": 2,
+"words": [
+"Background Battle"
+],
+"function": "daily_story",
+"call": "_tap_line",
+"label": "Press \"Background Battle\"",
+"features": [
+"dailystory"
+]
+},
+"tower.tap_home_cultivation_trip": {
+"kind": "tap",
+"wait": 1.5,
+"spot": [
+1385,
+738
+],
+"function": "daily_tower",
+"call": "tap",
+"label": "Village: Cultivation Trip",
+"features": [
+"dailytower"
+]
+},
+"cultivation_from_trip.tap_trial_cards": {
+"kind": "tap",
+"wait": 1.5,
+"spot": [
+791,
+494
+],
+"function": "_cultivation_from_trip",
+"call": "tap",
+"label": "Choose the trial card",
+"features": [
+"trials2",
+"tasks2",
+"dailytower"
+]
+},
+"cultivation_from_trip.tap_floor_challenge": {
+"kind": "tap",
+"wait": 1.5,
+"spot": [
+1759,
+928
+],
+"function": "_cultivation_from_trip",
+"call": "tap",
+"label": "Floor list: Challenge",
+"features": [
+"trials2",
+"tasks2",
+"dailytower"
+]
+},
+"cultivation_from_trip.tap_prebattle_challenge": {
+"kind": "tap",
+"wait": 1.5,
+"spot": [
+1746,
+949
+],
+"function": "_cultivation_from_trip",
+"call": "tap",
+"label": "Pre-Battle: Challenge",
+"features": [
+"trials2",
+"tasks2",
+"dailytower"
+]
+},
+"carnival.open_d_event": {
+"kind": "open",
+"spot": [
+1190,
+275
+],
+"words": [
+"Ninjutsu Pass"
+],
+"wait": 1.5,
+"function": "daily_carnival",
+"call": "_open",
+"label": "Village: the event icon",
+"features": [
+"carnival"
+]
+},
+"carnival.tap_60_165": {
+"kind": "tap",
+"note": "Garden Carnival tab (top of the list)",
+"wait": 1.5,
+"spot": [
+60,
+165
+],
+"function": "daily_carnival",
+"call": "tap",
+"label": "Garden Carnival tab",
+"features": [
+"carnival"
+]
+},
+"carnival.tap_1087_972": {
+"kind": "tap",
+"note": "Single Draw mode (your rule: single draws, 1 ticket each)",
+"wait": 1.5,
+"spot": [
+1087,
+972
+],
+"function": "daily_carnival",
+"call": "tap",
+"label": "Single Draw",
+"features": [
+"carnival"
+]
+},
+"carnival.press_next_round": {
+"kind": "found",
+"wait": 1.5,
+"words": [
+"Next Round"
+],
+"function": "daily_carnival",
+"call": "_tap_line",
+"label": "Press \"Next Round\"",
+"features": [
+"carnival"
+]
+},
+"carnival.close_reward": {
+"kind": "close",
+"function": "daily_carnival",
+"call": "_dismiss",
+"label": "Close the reward window, if there is one",
+"features": [
+"carnival"
+]
+},
+"carnival.wait": {
+"kind": "wait",
+"wait": 2,
+"note": "counter may be hidden by an animation: look once more",
+"function": "daily_carnival",
+"call": "time.sleep",
+"label": "Wait",
+"features": [
+"carnival"
+]
+},
+"carnival.tap_found": {
+"kind": "found",
+"wait": 1.5,
+"function": "daily_carnival",
+"call": "tap",
+"label": "Press Draw",
+"features": [
+"carnival"
+]
+},
+"carnival.back": {
+"kind": "back",
+"note": "never buy tickets",
+"wait": 1,
+"function": "daily_carnival",
+"call": "_key_back",
+"label": "Press Back when a ticket would cost something",
+"features": [
+"carnival"
+]
+},
+"carnival.close_reward_2": {
+"kind": "close",
+"function": "daily_carnival",
+"call": "_dismiss",
+"label": "Close the reward window, if there is one",
+"features": [
+"carnival"
+]
+},
+"event.open_d_event": {
+"kind": "open",
+"spot": [
+1190,
+275
+],
+"words": [
+"Ninjutsu Pass"
+],
+"wait": 1.5,
+"function": "daily_event",
+"call": "_open",
+"label": "Village: the event icon",
+"features": [
+"event"
+]
+},
+"event.press_carnival_pack": {
+"kind": "found",
+"wait": 1.2,
+"words": [
+"Carnival Pack"
+],
+"function": "daily_event",
+"call": "_tap_line",
+"label": "Press \"Carnival Pack\"",
+"features": [
+"event"
+]
+},
+"event.press_free": {
+"kind": "found",
+"wait": 1.2,
+"words": [
+"Free"
+],
+"function": "daily_event",
+"call": "_tap_line",
+"label": "Press \"Free\"",
+"features": [
+"event"
+]
+},
+"event.close_reward": {
+"kind": "close",
+"function": "daily_event",
+"call": "_dismiss",
+"label": "Close the reward window, if there is one",
+"features": [
+"event"
+]
+},
+"event.press_deluxe": {
+"kind": "found",
+"wait": 1.2,
+"words": [
+"Deluxe"
+],
+"function": "daily_event",
+"call": "_tap_line",
+"label": "Press \"Deluxe\"",
+"features": [
+"event"
+]
+},
+"event.tap_found": {
+"kind": "found",
+"wait": 1.2,
+"function": "daily_event",
+"call": "tap",
+"label": "Tap the free gift",
+"features": [
+"event"
+]
+},
+"event.tap_d_blank": {
+"kind": "tap",
+"wait": 1,
+"spot": [
+960,
+1000
+],
+"function": "daily_event",
+"call": "tap",
+"label": "Tap the empty spot that closes a window",
+"features": [
+"event"
+]
+},
+"event.back": {
+"kind": "back",
+"wait": 1,
+"function": "daily_event",
+"call": "_key_back",
+"label": "Press Back",
+"features": [
+"event"
+]
+},
+"event.press_ninjutsu_pass": {
+"kind": "found",
+"wait": 1.2,
+"words": [
+"Ninjutsu Pass"
+],
+"function": "daily_event",
+"call": "_tap_line",
+"label": "Press \"Ninjutsu Pass\"",
+"features": [
+"event"
+]
+},
+"event.tap_1680_178": {
+"kind": "tap",
+"note": "Daily Tasks",
+"wait": 1.2,
+"spot": [
+1680,
+178
+],
+"function": "daily_event",
+"call": "tap",
+"label": "Daily Tasks tab",
+"features": [
+"event"
+]
+},
+"event.claim_golds": {
+"kind": "claim",
+"words": [
+"Claim"
+],
+"function": "daily_event",
+"call": "_claim_golds",
+"label": "Press every gold \"Claim\" button",
+"features": [
+"event"
+]
+},
+"event.tap_1400_178": {
+"kind": "tap",
+"note": "Pass Rewards (\"Continue to claim\" = paid part, never pressed)",
+"wait": 1.2,
+"spot": [
+1400,
+178
+],
+"function": "daily_event",
+"call": "tap",
+"label": "Pass Rewards tab",
+"features": [
+"event"
+]
+},
+"event.claim_golds_2": {
+"kind": "claim",
+"words": [
+"Claim"
+],
+"function": "daily_event",
+"call": "_claim_golds",
+"label": "Press every gold \"Claim\" button",
+"features": [
+"event"
+]
+},
+"event.treasures": {
+"kind": "chests",
+"function": "daily_event",
+"call": "_claim_chests",
+"label": "Tap the treasures and chests that can be claimed",
+"features": [
+"event"
+]
+},
+"market_buy.tap_found": {
+"kind": "found",
+"wait": 1.2,
+"function": "_market_buy",
+"call": "tap",
+"label": "Press the item to buy",
+"features": [
+"trials2",
+"tasks2",
+"market"
+]
+},
+"market_buy.close_reward": {
+"kind": "close",
+"function": "_market_buy",
+"call": "_dismiss",
+"label": "Close the reward window, if there is one",
+"features": [
+"trials2",
+"tasks2",
+"market"
+]
+},
+"market_buy.back": {
+"kind": "back",
+"wait": 1,
+"function": "_market_buy",
+"call": "_key_back",
+"label": "Press Back when something else opened",
+"features": [
+"trials2",
+"tasks2",
+"market"
+]
+},
+"market_scroll.swipe": {
+"kind": "swipe",
+"ms": 900,
+"function": "_market_scroll",
+"call": "adb",
+"label": "Scroll the items",
+"features": [
+"trials2",
+"tasks2",
+"market"
+]
+},
+"market_here.press_free_refill": {
+"kind": "found",
+"wait": 1.5,
+"words": [
+"Free Refill"
+],
+"function": "_market_here",
+"call": "_tap_line",
+"label": "Press \"Free Refill\"",
+"features": [
+"trials2",
+"tasks2",
+"market"
+]
+},
+"market_here.press_refill": {
+"kind": "found",
+"wait": 1.8,
+"words": [
+"Refill"
+],
+"function": "_market_here",
+"call": "_tap_line",
+"label": "Press \"Refill\"",
+"features": [
+"trials2",
+"tasks2",
+"market"
+]
+},
+"claim_badged_tabs.tap_found": {
+"kind": "found",
+"wait": 1.2,
+"function": "_claim_badged_tabs",
+"call": "tap",
+"label": "Open a tab with a red mark",
+"features": [
+"trials2",
+"tasks2",
+"ranked2",
+"renegade",
+"ranked",
+"event"
+]
+},
+"claim_badged_tabs.claim_golds": {
+"kind": "claim",
+"words": [
+"Claim"
+],
+"function": "_claim_badged_tabs",
+"call": "_claim_golds",
+"label": "Press every gold \"Claim\" button",
+"features": [
+"trials2",
+"tasks2",
+"ranked2",
+"renegade",
+"ranked",
+"event"
+]
+},
+"claim_badged_tabs.treasures": {
+"kind": "chests",
+"function": "_claim_badged_tabs",
+"call": "_claim_chests",
+"label": "Tap the treasures and chests that can be claimed",
+"features": [
+"trials2",
+"tasks2",
+"ranked2",
+"renegade",
+"ranked",
+"event"
+]
+},
+"gear_open_lowest.open_d_ninja": {
+"kind": "open",
+"spot": [
+1500,
+990
+],
+"words": [
+"Remove All"
+],
+"wait": 1.5,
+"function": "_gear_open_lowest",
+"call": "_open",
+"label": "Village: Ninja",
+"features": [
+"tasks2",
+"gear"
+]
+},
+"gear_open_lowest.tap_gear_ninja_card": {
+"kind": "tap",
+"wait": 1.5,
+"spot": [
+1555,
+940
+],
+"function": "_gear_open_lowest",
+"call": "tap",
+"label": "Choose Sasuke's card",
+"features": [
+"tasks2",
+"gear"
+]
+},
+"gear_open_lowest.tap_found": {
+"kind": "found",
+"note": "-> \"Gear Details\" pop-up (Remove / Develop / Replace)",
+"wait": 0.4,
+"function": "_gear_open_lowest",
+"call": "tap",
+"label": "Tap the lowest gear piece",
+"features": [
+"tasks2",
+"gear"
+]
+},
+"gear_open_lowest.press_develop": {
+"kind": "found",
+"note": "Develop (never Remove or Replace)",
+"wait": 0.4,
+"words": [
+"Develop"
+],
+"function": "_gear_open_lowest",
+"call": "_tap_line",
+"label": "Press \"Develop\"",
+"features": [
+"tasks2",
+"gear"
+]
+},
+"gear_open_lowest.back": {
+"kind": "back",
+"note": "not gear: close the pop-up, touch nothing",
+"wait": 1,
+"function": "_gear_open_lowest",
+"call": "_key_back",
+"label": "Press Back, it was not a gear piece",
+"features": [
+"tasks2",
+"gear"
+]
+},
+"gear.tap_345_240": {
+"kind": "tap",
+"note": "Refine tab",
+"wait": 0.8,
+"spot": [
+345,
+240
+],
+"function": "daily_gear",
+"call": "tap",
+"label": "Refine tab",
+"features": [
+"tasks2",
+"gear"
+]
+},
+"gear.back": {
+"kind": "back",
+"wait": 1,
+"function": "daily_gear",
+"call": "_key_back",
+"label": "Press Back",
+"features": [
+"tasks2",
+"gear"
+]
+},
+"gear.tap_1260_906": {
+"kind": "tap",
+"note": "Quick Add",
+"wait": 1,
+"spot": [
+1260,
+906
+],
+"function": "daily_gear",
+"call": "tap",
+"label": "Quick Add",
+"features": [
+"tasks2",
+"gear"
+]
+},
+"gear.tap_1563_906": {
+"kind": "tap",
+"note": "Refine",
+"wait": 1.5,
+"spot": [
+1563,
+906
+],
+"function": "daily_gear",
+"call": "tap",
+"label": "Refine",
+"features": [
+"tasks2",
+"gear"
+]
+},
+"gear.back_2": {
+"kind": "back",
+"wait": 1,
+"function": "daily_gear",
+"call": "_key_back",
+"label": "Press Back",
+"features": [
+"tasks2",
+"gear"
+]
+},
+"gear.close_reward": {
+"kind": "close",
+"function": "daily_gear",
+"call": "_dismiss",
+"label": "Close the reward window, if there is one",
+"features": [
+"tasks2",
+"gear"
+]
+},
+"gear.tap_1710_125": {
+"kind": "tap",
+"note": "close Gear Development",
+"wait": 0.8,
+"spot": [
+1710,
+125
+],
+"function": "daily_gear",
+"call": "tap",
+"label": "Close Gear Development with its X",
+"features": [
+"tasks2",
+"gear"
+]
+},
+"call_of_the_wind.tap_1780_1000": {
+"kind": "tap",
+"note": "round Challenge button",
+"wait": 0.5,
+"spot": [
+1780,
+1000
+],
+"function": "_call_of_the_wind",
+"call": "tap",
+"label": "The round Challenge button",
+"features": [
+"wind",
+"modes"
+]
+},
+"call_of_the_wind.press_challenge": {
+"kind": "found",
+"wait": 0.3,
+"words": [
+"Challenge"
+],
+"function": "_call_of_the_wind",
+"call": "_tap_line",
+"label": "Line-up: Challenge",
+"features": [
+"wind",
+"modes"
+]
+},
+"call_of_the_wind.press_cancel": {
+"kind": "found",
+"wait": 0.5,
+"words": [
+"Cancel"
+],
+"function": "_call_of_the_wind",
+"call": "_tap_line",
+"label": "\"Continue to exit?\": Cancel",
+"features": [
+"wind",
+"modes"
+]
+},
+"call_of_the_wind.tap_found": {
+"kind": "found",
+"wait": 0.5,
+"function": "_call_of_the_wind",
+"call": "tap",
+"label": "Press Skip",
+"features": [
+"wind",
+"modes"
+]
+},
+"call_of_the_wind.tap_d_blank": {
+"kind": "tap",
+"wait": 0.5,
+"spot": [
+960,
+1000
+],
+"function": "_call_of_the_wind",
+"call": "tap",
+"label": "Tap the empty spot that closes a window",
+"features": [
+"wind",
+"modes"
+]
+},
+"call_of_the_wind.tap_d_blank_2": {
+"kind": "tap",
+"wait": 0.8,
+"spot": [
+960,
+1000
+],
+"function": "_call_of_the_wind",
+"call": "tap",
+"label": "Tap a fixed spot",
+"features": [
+"wind",
+"modes"
+]
+},
+"assault.open_d_village": {
+"kind": "open",
+"spot": [
+830,
+400
+],
+"words": [
+"Renegade"
+],
+"wait": 1.5,
+"function": "daily_assault",
+"call": "_open",
+"label": "Village: Ninja Village",
+"features": [
+"assault"
+]
+},
+"assault.tap_590_820": {
+"kind": "tap",
+"note": "Renegade Assault button",
+"wait": 0.5,
+"spot": [
+590,
+820
+],
+"function": "daily_assault",
+"call": "tap",
+"label": "Renegade Assault button",
+"features": [
+"assault"
+]
+},
+"assault.press_challenge": {
+"kind": "found",
+"wait": 0.5,
+"words": [
+"Challenge"
+],
+"function": "daily_assault",
+"call": "_tap_line",
+"label": "Press \"Challenge\"",
+"features": [
+"assault"
+]
+},
+"assault.press_quick_deploy": {
+"kind": "found",
+"note": "Quick Deploy first (your rule), then start the match",
+"wait": 0.8,
+"words": [
+"Quick Deploy"
+],
+"function": "daily_assault",
+"call": "_tap_line",
+"label": "Press \"Quick Deploy\"",
+"features": [
+"assault"
+]
+},
+"assault.press_challenge_2": {
+"kind": "found",
+"note": "line-up screen Challenge",
+"wait": 1,
+"words": [
+"Challenge"
+],
+"function": "daily_assault",
+"call": "_tap_line",
+"label": "Line-up: Challenge",
+"features": [
+"assault"
+]
+},
+"assault.skip": {
+"kind": "skip",
+"spot": [
+459,
+890
+],
+"function": "daily_assault",
+"call": "_skip_asap",
+"label": "Press Skip as soon as it shows",
+"features": [
+"assault"
+]
+},
+"assault.press_next": {
+"kind": "found",
+"note": "Next -> next stage line-up",
+"wait": 0.8,
+"words": [
+"Next",
+"Tap anywhere"
+],
+"function": "daily_assault",
+"call": "_tap_line",
+"label": "After a win: Next",
+"features": [
+"assault"
+]
+},
+"assault.tap_d_blank": {
+"kind": "tap",
+"note": "last one (or a loss): back to the Assault screen",
+"wait": 1,
+"spot": [
+960,
+1000
+],
+"function": "daily_assault",
+"call": "tap",
+"label": "Tap the empty spot that closes a window",
+"features": [
+"assault"
+]
+},
+"assault.press_challenge_3": {
+"kind": "found",
+"wait": 0.5,
+"words": [
+"Challenge"
+],
+"function": "daily_assault",
+"call": "_tap_line",
+"label": "Press Challenge for the next fight",
+"features": [
+"assault"
+]
+},
+"wind.open_d_adventure": {
+"kind": "open",
+"spot": [
+295,
+620
+],
+"words": [
+"Lost Tower"
+],
+"wait": 1.5,
+"function": "daily_wind",
+"call": "_open",
+"label": "Village: Realm Adventure",
+"features": [
+"wind"
+]
+},
+"wind.press_call_of_the_wind": {
+"kind": "found",
+"wait": 0.8,
+"words": [
+"Call of the Wind"
+],
+"function": "daily_wind",
+"call": "_tap_line",
+"label": "Press \"Call of the Wind\"",
+"features": [
+"wind"
+]
+},
+"modes.open_d_adventure": {
+"kind": "open",
+"spot": [
+295,
+620
+],
+"words": [
+"Lost Tower"
+],
+"wait": 1.5,
+"function": "daily_modes",
+"call": "_open",
+"label": "Village: Realm Adventure",
+"features": [
+"modes"
+]
+},
+"modes.press_found": {
+"kind": "found",
+"wait": 0.8,
+"function": "daily_modes",
+"call": "_tap_line",
+"label": "Open a mode with a red mark",
+"features": [
+"modes"
+]
+},
+"modes.treasures": {
+"kind": "chests",
+"note": "badged reward chests in the mode (e.g. Lost Tower \"Today's Rewards\")",
+"function": "daily_modes",
+"call": "_claim_chests",
+"label": "Tap the treasures and chests that can be claimed",
+"features": [
+"modes"
+]
+},
+"modes.tap_today": {
+"kind": "found",
+"wait": 1,
+"words": [
+"Today"
+],
+"function": "daily_modes",
+"call": "tap",
+"label": "Lost Tower: Today's Rewards",
+"features": [
+"modes"
+]
+},
+"modes.close_reward": {
+"kind": "close",
+"function": "daily_modes",
+"call": "_dismiss",
+"label": "Close the reward window, if there is one",
+"features": [
+"modes"
+]
+},
+"modes.press_sweep": {
+"kind": "found",
+"wait": 1,
+"words": [
+"Sweep"
+],
+"function": "daily_modes",
+"call": "_tap_line",
+"label": "Press \"Sweep\"",
+"features": [
+"modes"
+]
+},
+"modes.press_confirm": {
+"kind": "found",
+"wait": 1,
+"words": [
+"Confirm"
+],
+"function": "daily_modes",
+"call": "_tap_line",
+"label": "Press \"Confirm\"",
+"features": [
+"modes"
+]
+},
+"modes.close_reward_2": {
+"kind": "close",
+"function": "daily_modes",
+"call": "_dismiss",
+"label": "Close the reward window, if there is one",
+"features": [
+"modes"
+]
+},
+"modes.tap_found": {
+"kind": "found",
+"wait": 0.8,
+"function": "daily_modes",
+"call": "tap",
+"label": "Realm Adventure: the stamina chests",
+"features": [
+"modes"
+]
+},
+"modes.close_reward_3": {
+"kind": "close",
+"function": "daily_modes",
+"call": "_dismiss",
+"label": "Close the reward window, if there is one",
+"features": [
+"modes"
+]
+},
+"modes.treasures_2": {
+"kind": "chests",
+"function": "daily_modes",
+"call": "_claim_chests",
+"label": "Tap the treasures and chests that can be claimed",
+"features": [
+"modes"
+]
+},
+"modes.tap_found_2": {
+"kind": "found",
+"wait": 1,
+"function": "daily_modes",
+"call": "tap",
+"label": "Press the start button",
+"features": [
+"modes"
+]
+},
+"modes.press_challenge": {
+"kind": "found",
+"wait": 1,
+"words": [
+"Challenge",
+"Confirm"
+],
+"function": "daily_modes",
+"call": "_tap_line",
+"label": "Line-up: Challenge or Confirm",
+"features": [
+"modes"
+]
+},
+"modes.tap_found_3": {
+"kind": "found",
+"wait": 1,
+"function": "daily_modes",
+"call": "tap",
+"label": "Start the next training fight",
+"features": [
+"modes"
+]
+},
+"modes.skip": {
+"kind": "skip",
+"spot": [
+459,
+890
+],
+"function": "daily_modes",
+"call": "_skip_asap",
+"label": "Press Skip as soon as it shows",
+"features": [
+"modes"
+]
+},
+"modes.tap_d_blank": {
+"kind": "tap",
+"wait": 1,
+"spot": [
+960,
+1000
+],
+"function": "daily_modes",
+"call": "tap",
+"label": "Tap the empty spot that closes a window",
+"features": [
+"modes"
+]
+},
+"badges.tap_found": {
+"kind": "found",
+"wait": 1.2,
+"function": "daily_badges",
+"call": "tap",
+"label": "Tap an icon with a red mark",
+"features": [
+"badges"
+]
+},
+"claim_here.press_found": {
+"kind": "found",
+"wait": 1.2,
+"function": "_claim_here",
+"call": "_tap_line",
+"label": "Press a free Claim, Collect or Free button",
+"features": [
+"signin",
+"tasks",
+"badges"
+]
+},
+"claim_here.back": {
+"kind": "back",
+"wait": 1,
+"function": "_claim_here",
+"call": "_key_back",
+"label": "Press Back when prices show up",
+"features": [
+"signin",
+"tasks",
+"badges"
+]
+},
+"claim_here.close_reward": {
+"kind": "close",
+"function": "_claim_here",
+"call": "_dismiss",
+"label": "Close the reward window, if there is one",
+"features": [
+"signin",
+"tasks",
+"badges"
+]
+},
+"claim_here.treasures": {
+"kind": "chests",
+"function": "_claim_here",
+"call": "_claim_chests",
+"label": "Tap the treasures and chests that can be claimed",
+"features": [
+"signin",
+"tasks",
+"badges"
+]
+},
+"badge_dive.tap_found": {
+"kind": "found",
+"wait": 1,
+"function": "_badge_dive",
+"call": "tap",
+"label": "Tap a red mark on the page",
+"features": [
+"badges"
+]
+},
+"badge_dive.back": {
+"kind": "back",
+"wait": 1,
+"function": "_badge_dive",
+"call": "_key_back",
+"label": "Press Back when prices show up",
+"features": [
+"badges"
+]
+},
+"badge_dive.back_2": {
+"kind": "back",
+"wait": 1,
+"function": "_badge_dive",
+"call": "_key_back",
+"label": "Press Back on a draw page",
+"features": [
+"badges"
+]
+},
+"badge_dive.close_reward": {
+"kind": "close",
+"function": "_badge_dive",
+"call": "_dismiss",
+"label": "Close the reward window, if there is one",
+"features": [
+"badges"
+]
+},
+"recruit_x10.tap_found": {
+"kind": "found",
+"wait": 1,
+"function": "_recruit_x10",
+"call": "tap",
+"label": "Choose the tab (Advanced or Elemental)",
+"features": [
+"tasks2",
+"recruit",
+"trials",
+"tasks"
+]
+},
+"recruit_x10.tap_1680_925": {
+"kind": "tap",
+"note": "x10",
+"wait": 3,
+"spot": [
+1680,
+925
+],
+"function": "_recruit_x10",
+"call": "tap",
+"label": "Recruit x10",
+"features": [
+"tasks2",
+"recruit",
+"trials",
+"tasks"
+]
+},
+"recruit_x10.tap_d_blank": {
+"kind": "tap",
+"note": "skip the card flips",
+"wait": 1,
+"spot": [
+960,
+1000
+],
+"function": "_recruit_x10",
+"call": "tap",
+"label": "Skip the card flips",
+"features": [
+"tasks2",
+"recruit",
+"trials",
+"tasks"
+]
+},
+"recruit_x10.press_confirm": {
+"kind": "found",
+"note": "Confirm, never the \"Recruit x10\" next to it",
+"wait": 1,
+"words": [
+"Confirm"
+],
+"function": "_recruit_x10",
+"call": "_tap_line",
+"label": "Press \"Confirm\"",
+"features": [
+"tasks2",
+"recruit",
+"trials",
+"tasks"
+]
+},
+"recruit_x10.back": {
+"kind": "back",
+"wait": 1,
+"function": "_recruit_x10",
+"call": "_key_back",
+"label": "Press Back",
+"features": [
+"tasks2",
+"recruit",
+"trials",
+"tasks"
+]
+},
+"recruit_x10.close_reward": {
+"kind": "close",
+"function": "_recruit_x10",
+"call": "_dismiss",
+"label": "Close the reward window, if there is one",
+"features": [
+"tasks2",
+"recruit",
+"trials",
+"tasks"
+]
+},
+"training_fights.tap_found": {
+"kind": "found",
+"wait": 1,
+"function": "_training_fights",
+"call": "tap",
+"label": "Press the start button",
+"features": [
+"trials"
+]
+},
+"training_fights.press_challenge": {
+"kind": "found",
+"wait": 1,
+"words": [
+"Challenge"
+],
+"function": "_training_fights",
+"call": "_tap_line",
+"label": "Line-up: Challenge",
+"features": [
+"trials"
+]
+},
+"training_fights.skip": {
+"kind": "skip",
+"spot": [
+459,
+890
+],
+"function": "_training_fights",
+"call": "_skip_asap",
+"label": "Press Skip as soon as it shows",
+"features": [
+"trials"
+]
+},
+"training_fights.tap_d_blank": {
+"kind": "tap",
+"wait": 1,
+"spot": [
+960,
+1000
+],
+"function": "_training_fights",
+"call": "tap",
+"label": "Tap the empty spot that closes a window",
+"features": [
+"trials"
+]
+},
+"trials.open_d_trials": {
+"kind": "open",
+"spot": [
+1501,
+285
+],
+"words": [
+"Path of Trials"
+],
+"wait": 1.5,
+"function": "daily_trials",
+"call": "_open",
+"label": "Village: Path of Trials",
+"features": [
+"trials"
+]
+},
+"trials.tap_found": {
+"kind": "found",
+"wait": 0.8,
+"function": "daily_trials",
+"call": "tap",
+"label": "Tap a points reward",
+"features": [
+"trials"
+]
+},
+"trials.close_reward": {
+"kind": "close",
+"function": "daily_trials",
+"call": "_dismiss",
+"label": "Close the reward window, if there is one",
+"features": [
+"trials"
+]
+},
+"trials.tap_960_1040": {
+"kind": "tap",
+"note": "close an info pop-up if that one was not reached yet",
+"wait": 0.5,
+"spot": [
+960,
+1040
+],
+"function": "daily_trials",
+"call": "tap",
+"label": "Close an info window",
+"features": [
+"trials"
+]
+},
+"trials.tap_found_2": {
+"kind": "found",
+"wait": 1,
+"function": "daily_trials",
+"call": "tap",
+"label": "Open a Day tab",
+"features": [
+"trials"
+]
+},
+"trials.press_buy": {
+"kind": "found",
+"wait": 1,
+"words": [
+"Buy"
+],
+"function": "daily_trials",
+"call": "_tap_line",
+"label": "Press \"Buy\"",
+"features": [
+"trials"
+]
+},
+"trials.press_confirm": {
+"kind": "found",
+"wait": 1,
+"words": [
+"Confirm"
+],
+"function": "daily_trials",
+"call": "_tap_line",
+"label": "Press \"Confirm\"",
+"features": [
+"trials"
+]
+},
+"trials.close_reward_2": {
+"kind": "close",
+"function": "daily_trials",
+"call": "_dismiss",
+"label": "Close the reward window, if there is one",
+"features": [
+"trials"
+]
+},
+"trials.claim_golds": {
+"kind": "claim",
+"words": [
+"Claim"
+],
+"function": "daily_trials",
+"call": "_claim_golds",
+"label": "Press every gold \"Claim\" button",
+"features": [
+"trials"
+]
+},
+"trials.press_found": {
+"kind": "found",
+"wait": 0.5,
+"function": "daily_trials",
+"call": "_tap_line",
+"label": "Press Go of a task",
+"features": [
+"trials"
+]
+},
+"trials.press_sweep_all": {
+"kind": "found",
+"wait": 1.2,
+"words": [
+"Sweep All",
+"Sweep"
+],
+"function": "daily_trials",
+"call": "_tap_line",
+"label": "Press \"Sweep All\" / \"Sweep\"",
+"features": [
+"trials"
+]
+},
+"trials.tap_d_blank": {
+"kind": "tap",
+"note": "close the rewards screen",
+"wait": 1,
+"spot": [
+960,
+1000
+],
+"function": "daily_trials",
+"call": "tap",
+"label": "Tap the empty spot that closes a window",
+"features": [
+"trials"
+]
+},
+"trials.close_reward_3": {
+"kind": "close",
+"function": "daily_trials",
+"call": "_dismiss",
+"label": "Close the reward window, if there is one",
+"features": [
+"trials"
+]
+},
+"trials.tap_found_3": {
+"kind": "found",
+"note": "back on the same day: carry on with its next Go task",
+"wait": 1,
+"function": "daily_trials",
+"call": "tap",
+"label": "Back to the same Day tab",
+"features": [
+"trials"
+]
+},
+"trials.claim_golds_2": {
+"kind": "claim",
+"words": [
+"Claim"
+],
+"function": "daily_trials",
+"call": "_claim_golds",
+"label": "Press every gold \"Claim\" button",
+"features": [
+"trials"
+]
+},
+"ranked.open_d_ranked": {
+"kind": "open",
+"spot": [
+618,
+860
+],
+"words": [
+"Daily Attempts"
+],
+"wait": 1.5,
+"function": "daily_ranked",
+"call": "_open",
+"label": "Village: Ranked",
+"features": [
+"ranked"
+]
+},
+"ranked.tap_1570_805": {
+"kind": "tap",
+"note": "Match",
+"wait": 0.3,
+"spot": [
+1570,
+805
+],
+"function": "daily_ranked",
+"call": "tap",
+"label": "Press Match",
+"features": [
+"ranked"
+]
+},
+"ranked.skip": {
+"kind": "skip",
+"spot": [
+246,
+891
+],
+"function": "daily_ranked",
+"call": "_skip_asap",
+"label": "Press Skip as soon as it shows",
+"features": [
+"ranked"
+]
+},
+"ranked.tap_d_blank": {
+"kind": "tap",
+"wait": 1,
+"spot": [
+960,
+1000
+],
+"function": "daily_ranked",
+"call": "tap",
+"label": "Tap the empty spot that closes a window",
+"features": [
+"ranked"
+]
+},
+"ranked.tap_1170_970": {
+"kind": "tap",
+"note": "Rewards",
+"wait": 1.5,
+"spot": [
+1170,
+970
+],
+"function": "daily_ranked",
+"call": "tap",
+"label": "Open Rewards",
+"features": [
+"ranked"
+]
+},
+"ranked.claim_golds": {
+"kind": "claim",
+"words": [
+"Claim"
+],
+"function": "daily_ranked",
+"call": "_claim_golds",
+"label": "Press every gold \"Claim\" button",
+"features": [
+"ranked"
+]
+},
+"ranked.treasures": {
+"kind": "chests",
+"function": "daily_ranked",
+"call": "_claim_chests",
+"label": "Tap the treasures and chests that can be claimed",
+"features": [
+"ranked"
+]
+},
+"sweep_all.press_sweep_all": {
+"kind": "found",
+"wait": 1.2,
+"words": [
+"Sweep All",
+"Sweep"
+],
+"function": "_sweep_all",
+"call": "_tap_line",
+"label": "Press \"Sweep All\" / \"Sweep\"",
+"features": [
+"trials2",
+"tasks2",
+"modes",
+"tasks"
+]
+},
+"sweep_all.tap_d_blank": {
+"kind": "tap",
+"wait": 1,
+"spot": [
+960,
+1000
+],
+"function": "_sweep_all",
+"call": "tap",
+"label": "Tap the empty spot that closes a window",
+"features": [
+"trials2",
+"tasks2",
+"modes",
+"tasks"
+]
+},
+"sweep_all.close_reward": {
+"kind": "close",
+"function": "_sweep_all",
+"call": "_dismiss",
+"label": "Close the reward window, if there is one",
+"features": [
+"trials2",
+"tasks2",
+"modes",
+"tasks"
+]
+},
+"task_has_go.swipe": {
+"kind": "swipe",
+"spot": [
+850,
+450
+],
+"to": [
+850,
+1000
+],
+"ms": 300,
+"function": "_task_has_go",
+"call": "adb",
+"label": "Scroll the task list up",
+"features": [
+"tasks"
+]
+},
+"task_has_go.wait": {
+"kind": "wait",
+"wait": 1,
+"function": "_task_has_go",
+"call": "time.sleep",
+"label": "Wait",
+"features": [
+"tasks"
+]
+},
+"task_has_go.swipe_2": {
+"kind": "swipe",
+"spot": [
+850,
+950
+],
+"to": [
+850,
+500
+],
+"ms": 600,
+"function": "_task_has_go",
+"call": "adb",
+"label": "Scroll the task list down",
+"features": [
+"tasks"
+]
+},
+"task_has_go.wait_2": {
+"kind": "wait",
+"wait": 1.2,
+"function": "_task_has_go",
+"call": "time.sleep",
+"label": "Wait",
+"features": [
+"tasks"
+]
+},
+"tasks_remaining.swipe": {
+"kind": "swipe",
+"spot": [
+850,
+450
+],
+"to": [
+850,
+1000
+],
+"ms": 300,
+"function": "_tasks_remaining",
+"call": "adb",
+"label": "Scroll the task list up",
+"features": [
+"tasks"
+]
+},
+"tasks_remaining.wait": {
+"kind": "wait",
+"wait": 1,
+"function": "_tasks_remaining",
+"call": "time.sleep",
+"label": "Wait",
+"features": [
+"tasks"
+]
+},
+"tasks_remaining.swipe_2": {
+"kind": "swipe",
+"spot": [
+850,
+950
+],
+"to": [
+850,
+500
+],
+"ms": 600,
+"function": "_tasks_remaining",
+"call": "adb",
+"label": "Scroll the task list down",
+"features": [
+"tasks"
+]
+},
+"tasks_remaining.wait_2": {
+"kind": "wait",
+"wait": 1,
+"function": "_tasks_remaining",
+"call": "time.sleep",
+"label": "Wait",
+"features": [
+"tasks"
+]
+},
+"tasks_remaining.press_found": {
+"kind": "found",
+"wait": 1.5,
+"function": "_tasks_remaining",
+"call": "_tap_line",
+"label": "Press Go of a task",
+"features": [
+"tasks"
+]
+},
+"tasks_claim.swipe": {
+"kind": "swipe",
+"spot": [
+850,
+450
+],
+"to": [
+850,
+1000
+],
+"ms": 300,
+"function": "_tasks_claim",
+"call": "adb",
+"label": "Scroll the task list up",
+"features": [
+"tasks"
+]
+},
+"tasks_claim.tap_found": {
+"kind": "found",
+"wait": 1.2,
+"function": "_tasks_claim",
+"call": "tap",
+"label": "Press the top Claim",
+"features": [
+"tasks"
+]
+},
+"tasks_claim.close_reward": {
+"kind": "close",
+"function": "_tasks_claim",
+"call": "_dismiss",
+"label": "Close the reward window, if there is one",
+"features": [
+"tasks"
+]
+},
+"tasks_claim.tap_609_290": {
+"kind": "tap",
+"note": "activity chests (one press opens every chest reached)",
+"wait": 1.2,
+"spot": [
+609,
+290
+],
+"function": "_tasks_claim",
+"call": "tap",
+"label": "Tap the activity chests",
+"features": [
+"tasks"
+]
+},
+"tasks_claim.close_reward_2": {
+"kind": "close",
+"function": "_tasks_claim",
+"call": "_dismiss",
+"label": "Close the reward window, if there is one",
+"features": [
+"tasks"
+]
+},
+"tasks_claim.treasures": {
+"kind": "chests",
+"function": "_tasks_claim",
+"call": "_claim_chests",
+"label": "Tap the treasures and chests that can be claimed",
+"features": [
+"tasks"
+]
+},
+"tasks_claim.tap_92_300": {
+"kind": "tap",
+"note": "Weekly tab: same claims",
+"wait": 1.2,
+"spot": [
+92,
+300
+],
+"function": "_tasks_claim",
+"call": "tap",
+"label": "Weekly tab",
+"features": [
+"tasks"
+]
+},
+"tasks_claim.claim_golds": {
+"kind": "claim",
+"words": [
+"Claim"
+],
+"function": "_tasks_claim",
+"call": "_claim_golds",
+"label": "Press every gold \"Claim\" button",
+"features": [
+"tasks"
+]
+},
+"tasks_claim.treasures_2": {
+"kind": "chests",
+"function": "_tasks_claim",
+"call": "_claim_chests",
+"label": "Tap the treasures and chests that can be claimed",
+"features": [
+"tasks"
+]
+},
+"recharge.icon_recharge": {
+"kind": "icon",
+"words": [
+"Recharge"
+],
+"function": "daily_recharge",
+"call": "_home_icon",
+"label": "Tap the icon \"Recharge\" on the village",
+"features": [
+"recharge"
+]
+},
+"recharge.tab_text": {
+"kind": "tab",
+"function": "daily_recharge",
+"call": "_tab",
+"label": "Open each tab: Daily Pack, Development Pack, Weekly Pack",
+"features": [
+"recharge"
+]
+},
+"recharge.free": {
+"kind": "free",
+"function": "daily_recharge",
+"call": "_press_free",
+"label": "Press the free buttons",
+"features": [
+"recharge"
+]
+},
+"recharge.treasures": {
+"kind": "chests",
+"function": "daily_recharge",
+"call": "_claim_chests",
+"label": "Tap the treasures and chests that can be claimed",
+"features": [
+"recharge"
+]
+},
+"benefits.icon_benefits": {
+"kind": "icon",
+"words": [
+"Benefits"
+],
+"function": "daily_benefits",
+"call": "_home_icon",
+"label": "Tap the icon \"Benefits\" on the village",
+"features": [
+"benefits"
+]
+},
+"benefits.tab_daily_sign": {
+"kind": "tab",
+"words": [
+"Daily Sign"
+],
+"function": "daily_benefits",
+"call": "_tab",
+"label": "Open the tab \"Daily Sign\"",
+"features": [
+"benefits"
+]
+},
+"benefits.claim_golds": {
+"kind": "claim",
+"words": [
+"Claim"
+],
+"function": "daily_benefits",
+"call": "_claim_golds",
+"label": "Press every gold \"Claim\" button",
+"features": [
+"benefits"
+]
+},
+"benefits.tab_deluxe_gift": {
+"kind": "tab",
+"words": [
+"Deluxe Gift",
+"Custom Deluxe"
+],
+"function": "daily_benefits",
+"call": "_tab",
+"label": "Open the tab \"Deluxe Gift\" / \"Custom Deluxe\"",
+"features": [
+"benefits"
+]
+},
+"benefits.treasures": {
+"kind": "chests",
+"function": "daily_benefits",
+"call": "_page_treasures",
+"label": "Tap the treasures and chests that can be claimed",
+"features": [
+"benefits"
+]
+},
+"benefits.tab_sign_in_fund": {
+"kind": "tab",
+"words": [
+"Sign-In Fund",
+"Fund"
+],
+"function": "daily_benefits",
+"call": "_tab",
+"label": "Open the tab \"Sign-In Fund\" / \"Fund\"",
+"features": [
+"benefits"
+]
+},
+"benefits.claim_golds_2": {
+"kind": "claim",
+"words": [
+"Claim"
+],
+"function": "daily_benefits",
+"call": "_claim_golds",
+"label": "Press every gold \"Claim\" button",
+"features": [
+"benefits"
+]
+},
+"cumrecharge.icon_cumulative": {
+"kind": "icon",
+"words": [
+"Cumulative"
+],
+"function": "daily_cumrecharge",
+"call": "_home_icon",
+"label": "Tap the icon \"Cumulative\" on the village",
+"features": [
+"cumrecharge"
+]
+},
+"cumrecharge.tab_1st_recharge": {
+"kind": "tab",
+"words": [
+"1st Recharge",
+"First Recharge",
+"Daily 1st"
+],
+"function": "daily_cumrecharge",
+"call": "_tab",
+"label": "Open the tab \"1st Recharge\" / \"First Recharge\"",
+"features": [
+"cumrecharge"
+]
+},
+"cumrecharge.treasures": {
+"kind": "chests",
+"function": "daily_cumrecharge",
+"call": "_page_treasures",
+"label": "Tap the treasures and chests that can be claimed",
+"features": [
+"cumrecharge"
+]
+},
+"trials_page.back": {
+"kind": "back",
+"wait": 1.2,
+"function": "_trials_page",
+"call": "_key_back",
+"label": "Press Back until the page shows",
+"features": [
+"trials2"
+]
+},
+"trials_page.icon_path_of_trials": {
+"kind": "icon",
+"words": [
+"Path of Trials",
+"Trials"
+],
+"function": "_trials_page",
+"call": "_home_icon",
+"label": "Tap the icon \"Path of Trials\" / \"Trials\" on the village",
+"features": [
+"trials2"
+]
+},
+"trials_page.open_d_trials": {
+"kind": "open",
+"spot": [
+1501,
+285
+],
+"words": [
+"Path of Trials"
+],
+"wait": 1.5,
+"function": "_trials_page",
+"call": "_open",
+"label": "Village: Path of Trials",
+"features": [
+"trials2"
+]
+},
+"trials_scroll_top.swipe": {
+"kind": "swipe",
+"spot": [
+1100,
+330
+],
+"to": [
+1100,
+740
+],
+"ms": 300,
+"function": "_trials_scroll_top",
+"call": "adb",
+"label": "Scroll the task list up",
+"features": [
+"trials2"
+]
+},
+"trials_scroll_down.swipe": {
+"kind": "swipe",
+"spot": [
+1100,
+720
+],
+"to": [
+1100,
+390
+],
+"ms": 900,
+"function": "_trials_scroll_down",
+"call": "adb",
+"label": "Scroll the task list down",
+"features": [
+"trials2"
+]
+},
+"trials_claim.press_found": {
+"kind": "found",
+"wait": 1.2,
+"function": "_trials_claim",
+"call": "_tap_line",
+"label": "Press the first Claim",
+"features": [
+"trials2"
+]
+},
+"trials_claim.back": {
+"kind": "back",
+"wait": 1,
+"function": "_trials_claim",
+"call": "_key_back",
+"label": "Press Back when prices show up",
+"features": [
+"trials2"
+]
+},
+"trials_claim.close_reward": {
+"kind": "close",
+"function": "_trials_claim",
+"call": "_dismiss",
+"label": "Close the reward window, if there is one",
+"features": [
+"trials2"
+]
+},
+"trials_buy.press_found": {
+"kind": "found",
+"wait": 1.2,
+"function": "_trials_buy",
+"call": "_tap_line",
+"label": "Special Offer: Buy",
+"features": [
+"trials2"
+]
+},
+"trials_buy.back": {
+"kind": "back",
+"wait": 1,
+"function": "_trials_buy",
+"call": "_key_back",
+"label": "Press Back when it costs real money",
+"features": [
+"trials2"
+]
+},
+"trials_buy.press_confirm": {
+"kind": "text",
+"words": [
+"Confirm"
+],
+"wait": 1.2,
+"function": "_trials_buy",
+"call": "_tap_text",
+"label": "Press \"Confirm\"",
+"features": [
+"trials2"
+]
+},
+"trials_buy.close_reward": {
+"kind": "close",
+"function": "_trials_buy",
+"call": "_dismiss",
+"label": "Close the reward window, if there is one",
+"features": [
+"trials2"
+]
+},
+"trial_story.press_challenge": {
+"kind": "text",
+"words": [
+"Challenge"
+],
+"wait": 1.2,
+"function": "_trial_story",
+"call": "_tap_text",
+"label": "Press \"Challenge\"",
+"features": [
+"trials2",
+"tasks2"
+]
+},
+"trial_story.press_challenge_2": {
+"kind": "text",
+"words": [
+"Challenge"
+],
+"wait": 1.2,
+"function": "_trial_story",
+"call": "_tap_text",
+"label": "Line-up: Challenge",
+"features": [
+"trials2",
+"tasks2"
+]
+},
+"trial_story.tap_background": {
+"kind": "found",
+"note": "the round icon above its label",
+"wait": 1.5,
+"fallback": [
+459,
+890
+],
+"words": [
+"Background"
+],
+"function": "_trial_story",
+"call": "tap",
+"label": "Press Background Battle (its round icon)",
+"features": [
+"trials2",
+"tasks2"
+]
+},
+"trial_story.press_confirm": {
+"kind": "text",
+"words": [
+"Confirm"
+],
+"wait": 1.2,
+"function": "_trial_story",
+"call": "_tap_text",
+"label": "Press \"Confirm\"",
+"features": [
+"trials2",
+"tasks2"
+]
+},
+"trial_story.press_background_battle": {
+"kind": "text",
+"words": [
+"Background Battle"
+],
+"wait": 1.2,
+"function": "_trial_story",
+"call": "_tap_text",
+"label": "Press \"Background Battle\"",
+"features": [
+"trials2",
+"tasks2"
+]
+},
+"trial_story.press_confirm_2": {
+"kind": "text",
+"words": [
+"Confirm"
+],
+"wait": 1.2,
+"function": "_trial_story",
+"call": "_tap_text",
+"label": "Press \"Confirm\"",
+"features": [
+"trials2",
+"tasks2"
+]
+},
+"trial_cultivation_old.press_text": {
+"kind": "text",
+"wait": 1.2,
+"function": "_trial_cultivation_old",
+"call": "_tap_text",
+"label": "Choose the trial card",
+"features": []
+},
+"trial_cultivation_old.press_challenge": {
+"kind": "text",
+"words": [
+"Challenge"
+],
+"wait": 1.2,
+"function": "_trial_cultivation_old",
+"call": "_tap_text",
+"label": "Press \"Challenge\"",
+"features": []
+},
+"trial_cultivation_old.press_challenge_2": {
+"kind": "text",
+"words": [
+"Challenge"
+],
+"wait": 1.2,
+"function": "_trial_cultivation_old",
+"call": "_tap_text",
+"label": "Pre-Battle: Challenge",
+"features": []
+},
+"recruit_tab.treasures": {
+"kind": "chests",
+"function": "_recruit_tab",
+"call": "_claim_chests",
+"label": "Tap the treasures and chests that can be claimed",
+"features": [
+"trials2"
+]
+},
+"recruit_tab.press_found": {
+"kind": "found",
+"wait": 1.5,
+"function": "_recruit_tab",
+"call": "_tap_line",
+"label": "Press the tab",
+"features": [
+"trials2"
+]
+},
+"recruit_tab.treasures_2": {
+"kind": "chests",
+"function": "_recruit_tab",
+"call": "_claim_chests",
+"label": "Tap the treasures and chests that can be claimed",
+"features": [
+"trials2"
+]
+},
+"trial_recruit.tap_x10": {
+"kind": "found",
+"wait": 3,
+"fallback": [
+1680,
+925
+],
+"words": [
+"x10",
+"10"
+],
+"function": "_trial_recruit",
+"call": "tap",
+"label": "Recruit x10",
+"features": [
+"trials2"
+]
+},
+"trial_recruit.tap_d_blank": {
+"kind": "tap",
+"note": "skip the card flips",
+"wait": 1,
+"spot": [
+960,
+1000
+],
+"function": "_trial_recruit",
+"call": "tap",
+"label": "Skip the card flips",
+"features": [
+"trials2"
+]
+},
+"trial_recruit.press_confirm": {
+"kind": "text",
+"words": [
+"Confirm"
+],
+"wait": 1.2,
+"function": "_trial_recruit",
+"call": "_tap_text",
+"label": "Press \"Confirm\"",
+"features": [
+"trials2"
+]
+},
+"trial_recruit.back": {
+"kind": "back",
+"wait": 1,
+"function": "_trial_recruit",
+"call": "_key_back",
+"label": "Press Back",
+"features": [
+"trials2"
+]
+},
+"trial_recruit.close_reward": {
+"kind": "close",
+"function": "_trial_recruit",
+"call": "_dismiss",
+"label": "Close the reward window, if there is one",
+"features": [
+"trials2"
+]
+},
+"trial_friends.press_quick_claim": {
+"kind": "text",
+"words": [
+"Quick Claim"
+],
+"wait": 1.2,
+"function": "_trial_friends",
+"call": "_tap_text",
+"label": "Press \"Quick Claim\"",
+"features": [
+"trials2",
+"tasks2"
+]
+},
+"trial_friends.close_reward": {
+"kind": "close",
+"function": "_trial_friends",
+"call": "_dismiss",
+"label": "Close the reward window, if there is one",
+"features": [
+"trials2",
+"tasks2"
+]
+},
+"trial_friends.treasures": {
+"kind": "chests",
+"function": "_trial_friends",
+"call": "_claim_chests",
+"label": "Tap the treasures and chests that can be claimed",
+"features": [
+"trials2",
+"tasks2"
+]
+},
+"trial_friends.tap_1710_125": {
+"kind": "tap",
+"note": "close Friends with its X",
+"wait": 1,
+"spot": [
+1710,
+125
+],
+"function": "_trial_friends",
+"call": "tap",
+"label": "Close Friends with its X",
+"features": [
+"trials2",
+"tasks2"
+]
+},
+"trials2.icon_path_of_trials": {
+"kind": "icon",
+"words": [
+"Path of Trials",
+"Trials"
+],
+"function": "daily_trials2",
+"call": "_home_icon",
+"label": "Tap the icon \"Path of Trials\" / \"Trials\" on the village",
+"features": [
+"trials2"
+]
+},
+"trials2.press_found": {
+"kind": "found",
+"wait": 1,
+"function": "daily_trials2",
+"call": "_tap_line",
+"label": "Press Sign In",
+"features": [
+"trials2"
+]
+},
+"trials2.close_reward": {
+"kind": "close",
+"function": "daily_trials2",
+"call": "_dismiss",
+"label": "Close the reward window, if there is one",
+"features": [
+"trials2"
+]
+},
+"trials2.press_found_2": {
+"kind": "found",
+"wait": 1.5,
+"function": "daily_trials2",
+"call": "_tap_line",
+"label": "Press Go of a task",
+"features": [
+"trials2"
+]
+},
+"trials_visit.treasures": {
+"kind": "chests",
+"function": "_trials_visit",
+"call": "_claim_chests",
+"label": "Tap the treasures and chests that can be claimed",
+"features": [
+"trials2",
+"tasks2"
+]
+},
+"trials_visit.treasures_2": {
+"kind": "chests",
+"function": "_trials_visit",
+"call": "_claim_chests",
+"label": "Tap the treasures again before leaving",
+"features": [
+"trials2",
+"tasks2"
+]
+},
+"trials_points.tap_found": {
+"kind": "found",
+"wait": 1.2,
+"function": "_trials_points",
+"call": "tap",
+"label": "Tap a points reward that is reached",
+"features": [
+"trials2"
+]
+},
+"trials_points.close_reward": {
+"kind": "close",
+"function": "_trials_points",
+"call": "_close_reward",
+"label": "Close the reward window, if there is one",
+"features": [
+"trials2"
+]
+},
+"trials_points.tap_d_blank": {
+"kind": "tap",
+"note": "a pop-up (already claimed): close it",
+"wait": 1,
+"spot": [
+960,
+1000
+],
+"function": "_trials_points",
+"call": "tap",
+"label": "Tap the empty spot that closes a window",
+"features": [
+"trials2"
+]
+},
+"trials_claims.treasures": {
+"kind": "chests",
+"function": "_trials_claims",
+"call": "_claim_chests",
+"label": "Tap the treasures and chests that can be claimed",
+"features": [
+"trials2"
+]
+},
+"open_packs.tap_found": {
+"kind": "found",
+"wait": 1.5,
+"function": "_open_packs",
+"call": "tap",
+"label": "Press Packs",
+"features": [
+"value"
+]
+},
+"open_packs.back": {
+"kind": "back",
+"wait": 1.5,
+"function": "_open_packs",
+"call": "_key_back",
+"label": "Press Back",
+"features": [
+"value"
+]
+},
+"lovebird_packs.press_found": {
+"kind": "found",
+"wait": 1.2,
+"function": "_lovebird_packs",
+"call": "_tap_line",
+"label": "Press Free",
+"features": [
+"value"
+]
+},
+"lovebird_packs.close_reward": {
+"kind": "close",
+"function": "_lovebird_packs",
+"call": "_close_reward",
+"label": "Close the reward window, if there is one",
+"features": [
+"value"
+]
+},
+"lovebird_packs.press_found_2": {
+"kind": "found",
+"wait": 1,
+"function": "_lovebird_packs",
+"call": "_tap_line",
+"label": "Press Buy on the gem pack",
+"features": [
+"value"
+]
+},
+"lovebird_packs.back": {
+"kind": "back",
+"wait": 1,
+"function": "_lovebird_packs",
+"call": "_key_back",
+"label": "Press Back",
+"features": [
+"value"
+]
+},
+"lovebird_packs.press_found_3": {
+"kind": "found",
+"wait": 1.2,
+"function": "_lovebird_packs",
+"call": "_tap_line",
+"label": "Press Use",
+"features": [
+"value"
+]
+},
+"lovebird_packs.close_reward_2": {
+"kind": "close",
+"function": "_lovebird_packs",
+"call": "_close_reward",
+"label": "Close the reward window, if there is one",
+"features": [
+"value"
+]
+},
+"value.icon_value_event": {
+"kind": "icon",
+"words": [
+"Value Event",
+"Value"
+],
+"function": "daily_value",
+"call": "_home_icon",
+"label": "Tap the icon \"Value Event\" / \"Value\" on the village",
+"features": [
+"value"
+]
+},
+"value.tab_fortune_voucher": {
+"kind": "tab",
+"words": [
+"Fortune Voucher",
+"Fortune"
+],
+"function": "daily_value",
+"call": "_tab",
+"label": "Open the tab \"Fortune Voucher\" / \"Fortune\"",
+"features": [
+"value"
+]
+},
+"value.treasures": {
+"kind": "chests",
+"function": "daily_value",
+"call": "_page_treasures",
+"label": "Tap the treasures and chests that can be claimed",
+"features": [
+"value"
+]
+},
+"value.tab_special_pack": {
+"kind": "tab",
+"words": [
+"Special Pack"
+],
+"function": "daily_value",
+"call": "_tab",
+"label": "Open the tab \"Special Pack\"",
+"features": [
+"value"
+]
+},
+"value.free": {
+"kind": "free",
+"function": "daily_value",
+"call": "_press_free",
+"label": "Press the free buttons",
+"features": [
+"value"
+]
+},
+"value.icon_value_event_2": {
+"kind": "icon",
+"words": [
+"Value Event",
+"Value"
+],
+"function": "daily_value",
+"call": "_home_icon",
+"label": "Tap the icon \"Value Event\" / \"Value\" on the village",
+"features": [
+"value"
+]
+},
+"value.tab_lovebird": {
+"kind": "tab",
+"words": [
+"Lovebird"
+],
+"function": "daily_value",
+"call": "_tab",
+"label": "Open the tab \"Lovebird\"",
+"features": [
+"value"
+]
+},
+"autoplay_page.press_found": {
+"kind": "found",
+"wait": 1.2,
+"function": "_autoplay_page",
+"call": "_tap_line",
+"label": "Press Claim (free, or for gems if you allow it)",
+"features": [
+"autoplay",
+"quickauto",
+"tasks2"
+]
+},
+"autoplay_page.back": {
+"kind": "back",
+"wait": 1,
+"function": "_autoplay_page",
+"call": "_key_back",
+"label": "Press Back when prices show up",
+"features": [
+"autoplay",
+"quickauto",
+"tasks2"
+]
+},
+"autoplay_page.close_reward": {
+"kind": "close",
+"function": "_autoplay_page",
+"call": "_close_reward",
+"label": "Close the reward window, if there is one",
+"features": [
+"autoplay",
+"quickauto",
+"tasks2"
+]
+},
+"autoplay_page.treasures": {
+"kind": "chests",
+"function": "_autoplay_page",
+"call": "_claim_chests",
+"label": "Tap the treasures and chests that can be claimed",
+"features": [
+"autoplay",
+"quickauto",
+"tasks2"
+]
+},
+"autoplay_page.treasures_2": {
+"kind": "chests",
+"function": "_autoplay_page",
+"call": "_claim_plain",
+"label": "Tap the treasures again before leaving",
+"features": [
+"autoplay",
+"quickauto",
+"tasks2"
+]
+},
+"autoplay.icon_autoplay_earnings": {
+"kind": "spoticon",
+"spot": [
+139,
+848
+],
+"words": [
+"Autoplay Earnings"
+],
+"function": "daily_autoplay",
+"call": "_spot_icon",
+"label": "Tap the icon \"Autoplay Earnings\" on the village",
+"features": [
+"autoplay"
+]
+},
+"quickauto.icon_quick_autoplay": {
+"kind": "spoticon",
+"spot": [
+347,
+887
+],
+"words": [
+"Quick Autoplay"
+],
+"function": "daily_quickauto",
+"call": "_spot_icon",
+"label": "Tap the icon \"Quick Autoplay\" on the village",
+"features": [
+"quickauto"
+]
+},
+"stage_claim.wait": {
+"kind": "wait",
+"wait": 1,
+"function": "_stage_claim",
+"call": "time.sleep",
+"label": "Wait",
+"features": [
+"stage"
+]
+},
+"stage_claim.tap_found": {
+"kind": "found",
+"wait": 1.2,
+"function": "_stage_claim",
+"call": "tap",
+"label": "Press the stage reward",
+"features": [
+"stage"
+]
+},
+"stage_claim.close_reward": {
+"kind": "close",
+"function": "_stage_claim",
+"call": "_close_reward",
+"label": "Close the reward window, if there is one",
+"features": [
+"stage"
+]
+},
+"stage_claim.back": {
+"kind": "back",
+"wait": 1,
+"function": "_stage_claim",
+"call": "_key_back",
+"label": "Press Back",
+"features": [
+"stage"
+]
+},
+"war_here.open_d_great_war": {
+"kind": "open",
+"spot": [
+470,
+860
+],
+"words": [
+"Explore"
+],
+"wait": 3,
+"function": "_war_here",
+"call": "_open",
+"label": "Village: Great Ninja War",
+"features": [
+"tasks2"
+]
+},
+"war_explore.tap_1740_950": {
+"kind": "tap",
+"wait": 2,
+"spot": [
+1740,
+950
+],
+"function": "_war_explore",
+"call": "tap",
+"label": "Open Explore",
+"features": [
+"tasks2",
+"ninjawar",
+"tasks"
+]
+},
+"war_explore.wait": {
+"kind": "wait",
+"wait": 2,
+"function": "_war_explore",
+"call": "time.sleep",
+"label": "Wait",
+"features": [
+"tasks2",
+"ninjawar",
+"tasks"
+]
+},
+"war_explore.tap_found": {
+"kind": "found",
+"wait": 1.2,
+"function": "_war_explore",
+"call": "tap",
+"label": "Tap a spot with a red mark",
+"features": [
+"tasks2",
+"ninjawar",
+"tasks"
+]
+},
+"war_explore.back": {
+"kind": "back",
+"wait": 1,
+"function": "_war_explore",
+"call": "_key_back",
+"label": "Press Back",
+"features": [
+"tasks2",
+"ninjawar",
+"tasks"
+]
+},
+"war_explore.close_reward": {
+"kind": "close",
+"function": "_war_explore",
+"call": "_dismiss",
+"label": "Close the reward window, if there is one",
+"features": [
+"tasks2",
+"ninjawar",
+"tasks"
+]
+},
+"war_explore.back_2": {
+"kind": "back",
+"wait": 1.5,
+"function": "_war_explore",
+"call": "_key_back",
+"label": "Press Back",
+"features": [
+"tasks2",
+"ninjawar",
+"tasks"
+]
+},
+"war_mine_card.swipe": {
+"kind": "swipe",
+"spot": [
+1300,
+800
+],
+"to": [
+500,
+800
+],
+"ms": 600,
+"function": "_war_mine_card",
+"call": "adb",
+"label": "Swipe to the last card",
+"features": [
+"tasks2",
+"ninjawar",
+"tasks"
+]
+},
+"war_mine_card.wait": {
+"kind": "wait",
+"wait": 1.2,
+"function": "_war_mine_card",
+"call": "time.sleep",
+"label": "Wait",
+"features": [
+"tasks2",
+"ninjawar",
+"tasks"
+]
+},
+"war_mine_card.tap_found": {
+"kind": "found",
+"wait": 1.5,
+"function": "_war_mine_card",
+"call": "tap",
+"label": "Tap the mine card",
+"features": [
+"tasks2",
+"ninjawar",
+"tasks"
+]
+},
+"war_march.tap_100_900": {
+"kind": "tap",
+"note": "Search",
+"wait": 1.8,
+"spot": [
+100,
+900
+],
+"function": "_war_march",
+"call": "tap",
+"label": "Open Search",
+"features": [
+"tasks2",
+"ninjawar",
+"tasks"
+]
+},
+"war_march.swipe": {
+"kind": "swipe",
+"note": "cards back to the start",
+"spot": [
+500,
+800
+],
+"to": [
+1500,
+800
+],
+"ms": 500,
+"function": "_war_march",
+"call": "adb",
+"label": "Swipe the cards back to the start",
+"features": [
+"tasks2",
+"ninjawar",
+"tasks"
+]
+},
+"war_march.wait": {
+"kind": "wait",
+"wait": 1.5,
+"function": "_war_march",
+"call": "time.sleep",
+"label": "Wait",
+"features": [
+"tasks2",
+"ninjawar",
+"tasks"
+]
+},
+"war_march.swipe_2": {
+"kind": "swipe",
+"spot": [
+1300,
+800
+],
+"to": [
+500,
+800
+],
+"ms": 600,
+"function": "_war_march",
+"call": "adb",
+"label": "Swipe the cards to the left",
+"features": [
+"tasks2",
+"ninjawar",
+"tasks"
+]
+},
+"war_march.wait_2": {
+"kind": "wait",
+"wait": 1.5,
+"function": "_war_march",
+"call": "time.sleep",
+"label": "Wait",
+"features": [
+"tasks2",
+"ninjawar",
+"tasks"
+]
+},
+"war_march.tap_1200_735": {
+"kind": "tap",
+"note": "Gold Mine card (after one swipe to the left)",
+"wait": 1.5,
+"spot": [
+1200,
+735
+],
+"function": "_war_march",
+"call": "tap",
+"label": "Gold Mine card",
+"features": [
+"tasks2",
+"ninjawar",
+"tasks"
+]
+},
+"war_march.back": {
+"kind": "back",
+"wait": 1,
+"function": "_war_march",
+"call": "_key_back",
+"label": "Press Back",
+"features": [
+"tasks2",
+"ninjawar",
+"tasks"
+]
+},
+"war_march.tap_510_735": {
+"kind": "tap",
+"note": "first card: Stone Village Renegade",
+"wait": 1.5,
+"spot": [
+510,
+735
+],
+"function": "_war_march",
+"call": "tap",
+"label": "Renegade card",
+"features": [
+"tasks2",
+"ninjawar",
+"tasks"
+]
+},
+"war_march.tap_1730_935": {
+"kind": "tap",
+"note": "Search -> camera jumps to it and opens its panel",
+"wait": 2,
+"spot": [
+1730,
+935
+],
+"function": "_war_march",
+"call": "tap",
+"label": "Press Search",
+"features": [
+"tasks2",
+"ninjawar",
+"tasks"
+]
+},
+"war_march.back_2": {
+"kind": "back",
+"wait": 1,
+"function": "_war_march",
+"call": "_key_back",
+"label": "Press Back",
+"features": [
+"tasks2",
+"ninjawar",
+"tasks"
+]
+},
+"war_march.press_found": {
+"kind": "found",
+"wait": 1.5,
+"function": "_war_march",
+"call": "_tap_line",
+"label": "Press Attack or Gather",
+"features": [
+"tasks2",
+"ninjawar",
+"tasks"
+]
+},
+"war_march.back_3": {
+"kind": "back",
+"wait": 1,
+"function": "_war_march",
+"call": "_key_back",
+"label": "Press Back",
+"features": [
+"tasks2",
+"ninjawar",
+"tasks"
+]
+},
+"war_march.tap_1825_590": {
+"kind": "tap",
+"note": "Quick Deploy",
+"wait": 1,
+"spot": [
+1825,
+590
+],
+"function": "_war_march",
+"call": "tap",
+"label": "Quick Deploy",
+"features": [
+"tasks2",
+"ninjawar",
+"tasks"
+]
+},
+"war_march.tap_120_945": {
+"kind": "tap",
+"note": "March",
+"wait": 2,
+"spot": [
+120,
+945
+],
+"function": "_war_march",
+"call": "tap",
+"label": "March",
+"features": [
+"tasks2",
+"ninjawar",
+"tasks"
+]
+},
+"war_march.back_4": {
+"kind": "back",
+"wait": 1,
+"function": "_war_march",
+"call": "_key_back",
+"label": "Press Back",
+"features": [
+"tasks2",
+"ninjawar",
+"tasks"
+]
+},
+"task_exam.open_d_arena": {
+"kind": "open",
+"spot": [
+480,
+510
+],
+"words": [
+"Mid-Ninja Exam"
+],
+"wait": 1.5,
+"function": "_task_exam",
+"call": "_open",
+"label": "Village: Arena",
+"features": [
+"tasks2"
+]
+},
+"task_exam.tap_270_450": {
+"kind": "tap",
+"note": "Mid-Ninja Exam",
+"wait": 1.5,
+"spot": [
+270,
+450
+],
+"function": "_task_exam",
+"call": "tap",
+"label": "Mid-Ninja Exam card",
+"features": [
+"tasks2"
+]
+},
+"task_exam.press_free_challenge": {
+"kind": "found",
+"wait": 2,
+"words": [
+"Free Challenge"
+],
+"function": "_task_exam",
+"call": "_tap_line",
+"label": "Press \"Free Challenge\"",
+"features": [
+"tasks2"
+]
+},
+"task_exam.back": {
+"kind": "back",
+"wait": 1,
+"function": "_task_exam",
+"call": "_key_back",
+"label": "Press Back",
+"features": [
+"tasks2"
+]
+},
+"task_exam.skip": {
+"kind": "skip",
+"function": "_task_exam",
+"call": "_try_skip",
+"label": "Press Skip as soon as it shows",
+"features": [
+"tasks2"
+]
+},
+"task_exam.close_reward": {
+"kind": "close",
+"function": "_task_exam",
+"call": "_dismiss",
+"label": "Close the reward window, if there is one",
+"features": [
+"tasks2"
+]
+},
+"tasks_open.icon_tasks": {
+"kind": "spoticon",
+"spot": [
+1185,
+960
+],
+"words": [
+"Tasks"
+],
+"function": "_tasks_open",
+"call": "_spot_icon",
+"label": "Tap the icon \"Tasks\" on the village",
+"features": [
+"tasks2"
+]
+},
+"tasks_tab.press_found": {
+"kind": "found",
+"wait": 1.2,
+"function": "_tasks_tab",
+"call": "_tap_line",
+"label": "Press the tab",
+"features": [
+"tasks2"
+]
+},
+"tasks_top.swipe": {
+"kind": "swipe",
+"spot": [
+850,
+450
+],
+"to": [
+850,
+1000
+],
+"ms": 300,
+"function": "_tasks_top",
+"call": "adb",
+"label": "Scroll the task list up",
+"features": [
+"tasks2"
+]
+},
+"tasks_claim_top.press_found": {
+"kind": "found",
+"wait": 1.2,
+"function": "_tasks_claim_top",
+"call": "_tap_line",
+"label": "Press the top Claim (it claims them all)",
+"features": [
+"tasks2"
+]
+},
+"tasks_claim_top.close_reward": {
+"kind": "close",
+"function": "_tasks_claim_top",
+"call": "_close_reward",
+"label": "Close the reward window, if there is one",
+"features": [
+"tasks2"
+]
+},
+"tasks_claim_top.back": {
+"kind": "back",
+"wait": 1,
+"function": "_tasks_claim_top",
+"call": "_key_back",
+"label": "Press Back",
+"features": [
+"tasks2"
+]
+},
+"tasks_down.swipe": {
+"kind": "swipe",
+"spot": [
+850,
+950
+],
+"to": [
+850,
+600
+],
+"ms": 900,
+"function": "_tasks_down",
+"call": "adb",
+"label": "Scroll the task list down",
+"features": [
+"tasks2"
+]
+},
+"tasks_chests.tap_found": {
+"kind": "found",
+"wait": 1.2,
+"function": "_tasks_chests",
+"call": "tap",
+"label": "Tap the highest chest you reached",
+"features": [
+"tasks2"
+]
+},
+"tasks_chests.close_reward": {
+"kind": "close",
+"function": "_tasks_chests",
+"call": "_close_reward",
+"label": "Close the reward window, if there is one",
+"features": [
+"tasks2"
+]
+},
+"tasks_chests.tap_d_blank": {
+"kind": "tap",
+"note": "already claimed: only a pop-up",
+"wait": 1,
+"spot": [
+960,
+1000
+],
+"function": "_tasks_chests",
+"call": "tap",
+"label": "Tap the empty spot that closes a window",
+"features": [
+"tasks2"
+]
+},
+"tasks2.press_found": {
+"kind": "found",
+"wait": 1.5,
+"function": "daily_tasks2",
+"call": "_tap_line",
+"label": "Press Go of a task",
+"features": [
+"tasks2"
+]
+},
+"village_tab.tap_found": {
+"kind": "found",
+"wait": 1.2,
+"function": "_village_tab",
+"call": "tap",
+"label": "Press the tab",
+"features": [
+"village2"
+]
+},
+"village_tab.treasures": {
+"kind": "chests",
+"function": "_village_tab",
+"call": "_claim_plain",
+"label": "Tap the treasures and chests that can be claimed",
+"features": [
+"village2"
+]
+},
+"village_tab.back": {
+"kind": "back",
+"note": "a window left open on top of it",
+"wait": 1,
+"function": "_village_tab",
+"call": "_key_back",
+"label": "Press Back",
+"features": [
+"village2"
+]
+},
+"donate.tap_d_blank": {
+"kind": "tap",
+"wait": 1,
+"spot": [
+960,
+1000
+],
+"function": "_donate",
+"call": "tap",
+"label": "Tap the empty spot that closes a window",
+"features": [
+"village2"
+]
+},
+"donate.tap_found": {
+"kind": "found",
+"wait": 1,
+"function": "_donate",
+"call": "tap",
+"label": "Press the gold donation button",
+"features": [
+"village2"
+]
+},
+"donate.back": {
+"kind": "back",
+"wait": 1,
+"function": "_donate",
+"call": "_key_back",
+"label": "Press Back",
+"features": [
+"village2"
+]
+},
+"donate.tap_1475_195": {
+"kind": "tap",
+"note": "close the window with its X",
+"wait": 1,
+"spot": [
+1475,
+195
+],
+"function": "_donate",
+"call": "tap",
+"label": "Close the donation window with its X",
+"features": [
+"village2"
+]
+},
+"village_tech.tap_found": {
+"kind": "found",
+"wait": 1.2,
+"function": "_village_tech",
+"call": "tap",
+"label": "Open a tech to donate to",
+"features": [
+"village2"
+]
+},
+"village_settlement.press_donate": {
+"kind": "found",
+"wait": 1.2,
+"words": [
+"Donate"
+],
+"function": "_village_settlement",
+"call": "_tap_line",
+"label": "Press \"Donate\"",
+"features": [
+"village2"
+]
+},
+"village_open.tap_d_village": {
+"kind": "tap",
+"wait": 1,
+"spot": [
+830,
+400
+],
+"function": "_village_open",
+"call": "tap",
+"label": "Village: Ninja Village",
+"features": [
+"village2"
+]
+},
+"village_invasion.tap_found": {
+"kind": "found",
+"wait": 1,
+"function": "_village_invasion",
+"call": "tap",
+"label": "Open Rogue Ninja Invasion",
+"features": [
+"village2"
+]
+},
+"village_invasion.tap_found_2": {
+"kind": "found",
+"wait": 0.5,
+"function": "_village_invasion",
+"call": "tap",
+"label": "Press Skip",
+"features": [
+"village2"
+]
+},
+"village_invasion.tap_beast_cancel": {
+"kind": "tap",
+"wait": 1,
+"spot": [
+828,
+725
+],
+"function": "_village_invasion",
+"call": "tap",
+"label": "Tailed Beast reminder: Cancel",
+"features": [
+"village2"
+]
+},
+"village_invasion.back": {
+"kind": "back",
+"wait": 1,
+"function": "_village_invasion",
+"call": "_key_back",
+"label": "Press Back",
+"features": [
+"village2"
+]
+},
+"village_invasion.press_found": {
+"kind": "found",
+"wait": 0.8,
+"function": "_village_invasion",
+"call": "_tap_line",
+"label": "Press Next, or close the result",
+"features": [
+"village2"
+]
+},
+"village_invasion.tap_d_blank": {
+"kind": "tap",
+"wait": 0.8,
+"spot": [
+960,
+1000
+],
+"function": "_village_invasion",
+"call": "tap",
+"label": "Tap the empty spot that closes a window",
+"features": [
+"village2"
+]
+},
+"village_invasion.press_quick_deploy": {
+"kind": "found",
+"wait": 0.8,
+"words": [
+"Quick Deploy"
+],
+"function": "_village_invasion",
+"call": "_tap_line",
+"label": "Press \"Quick Deploy\"",
+"features": [
+"village2"
+]
+},
+"village_invasion.press_challenge": {
+"kind": "found",
+"wait": 1,
+"words": [
+"Challenge"
+],
+"function": "_village_invasion",
+"call": "_tap_line",
+"label": "Line-up: Challenge",
+"features": [
+"village2"
+]
+},
+"village_invasion.press_challenge_2": {
+"kind": "found",
+"note": "always Challenge (Sweep does not win new battles)",
+"wait": 0.8,
+"words": [
+"Challenge"
+],
+"function": "_village_invasion",
+"call": "_tap_line",
+"label": "Press Challenge (never Sweep)",
+"features": [
+"village2"
+]
+},
+"hub_pick.swipe": {
+"kind": "swipe",
+"ms": 700,
+"function": "_hub_pick",
+"call": "adb",
+"label": "Scroll the items down",
+"features": [
+"village2"
+]
+},
+"hub_pick.swipe_2": {
+"kind": "swipe",
+"note": "back up",
+"ms": 700,
+"function": "_hub_pick",
+"call": "adb",
+"label": "Scroll the items up",
+"features": [
+"village2"
+]
+},
+"hub_pick.press_found": {
+"kind": "found",
+"wait": 1.2,
+"function": "_hub_pick",
+"call": "_tap_line",
+"label": "Press Claim of the best item",
+"features": [
+"village2"
+]
+},
+"hub_pick.press_confirm": {
+"kind": "found",
+"wait": 1.2,
+"words": [
+"Confirm"
+],
+"function": "_hub_pick",
+"call": "_tap_line",
+"label": "Press \"Confirm\"",
+"features": [
+"village2"
+]
+},
+"hub_pick.back": {
+"kind": "back",
+"wait": 1,
+"function": "_hub_pick",
+"call": "_key_back",
+"label": "Press Back",
+"features": [
+"village2"
+]
+},
+"hub_pick.close_reward": {
+"kind": "close",
+"function": "_hub_pick",
+"call": "_close_reward",
+"label": "Close the reward window, if there is one",
+"features": [
+"village2"
+]
+},
+"hub_card.press_found": {
+"kind": "found",
+"wait": 1,
+"function": "_hub_card",
+"call": "_tap_line",
+"label": "Choose the next hub",
+"features": [
+"village2"
+]
+},
+"village_hub.tap_renegade_hub": {
+"kind": "found",
+"wait": 1.2,
+"fallback": [
+120,
+692
+],
+"words": [
+"Renegade Hub"
+],
+"function": "_village_hub",
+"call": "tap",
+"label": "Renegade Hub tab",
+"features": [
+"village2"
+]
+},
+"village_hub.tap_found": {
+"kind": "found",
+"wait": 1.5,
+"function": "_village_hub",
+"call": "tap",
+"label": "Open the hub",
+"features": [
+"village2"
+]
+},
+"village_hub.press_found": {
+"kind": "found",
+"wait": 1.2,
+"function": "_village_hub",
+"call": "_tap_line",
+"label": "Press Item (never Support)",
+"features": [
+"village2"
+]
+},
+"village_hub.tap_hub_x": {
+"kind": "tap",
+"wait": 1,
+"spot": [
+1484,
+200
+],
+"function": "_village_hub",
+"call": "tap",
+"label": "Close the Renegade Hub window with its X",
+"features": [
+"village2"
+]
+},
+"village2.icon_ninja_village": {
+"kind": "spoticon",
+"spot": [
+830,
+400
+],
+"words": [
+"Ninja Village"
+],
+"function": "daily_village2",
+"call": "_spot_icon",
+"label": "Tap the icon \"Ninja Village\" on the village",
+"features": [
+"village2"
+]
+},
+"village2.claim_sign_in": {
+"kind": "claim",
+"words": [
+"Sign In"
+],
+"function": "daily_village2",
+"call": "_claim_golds",
+"label": "Press every gold \"Sign In\" button",
+"features": [
+"village2"
+]
+},
+"village2.claim_golds": {
+"kind": "claim",
+"note": "several gifts: one Claim button at the bottom (Jman)",
+"words": [
+"Claim"
+],
+"function": "daily_village2",
+"call": "_claim_golds",
+"label": "Press the one Claim button for all gifts",
+"features": [
+"village2"
+]
+},
+"village2.claim_golds_2": {
+"kind": "claim",
+"note": "else one by one",
+"words": [
+"Claim"
+],
+"function": "daily_village2",
+"call": "_claim_golds",
+"label": "Press each Claim button, one by one",
+"features": [
+"village2"
+]
+},
+"adventure_card.open_d_adventure": {
+"kind": "open",
+"spot": [
+295,
+620
+],
+"words": [
+"Lost Tower"
+],
+"wait": 1.5,
+"function": "_adventure_card",
+"call": "_open",
+"label": "Village: Realm Adventure",
+"features": [
+"adventure2"
+]
+},
+"adventure_card.press_found": {
+"kind": "found",
+"wait": 1,
+"function": "_adventure_card",
+"call": "_tap_line",
+"label": "Press the card",
+"features": [
+"adventure2"
+]
+},
+"lost_tower_reward.treasures": {
+"kind": "chests",
+"function": "_lost_tower_reward",
+"call": "_claim_chests",
+"label": "Tap the treasures and chests that can be claimed",
+"features": [
+"adventure2"
+]
+},
+"lost_tower_reward.treasures_2": {
+"kind": "chests",
+"function": "_lost_tower_reward",
+"call": "_claim_plain",
+"label": "Tap the treasures again before leaving",
+"features": [
+"adventure2"
+]
+},
+"lost_tower_reward.tap_today": {
+"kind": "found",
+"note": "the cat sits this far above its label",
+"wait": 1,
+"words": [
+"Today"
+],
+"function": "_lost_tower_reward",
+"call": "tap",
+"label": "Tap Today's Rewards",
+"features": [
+"adventure2"
+]
+},
+"lost_tower_reward.close_reward": {
+"kind": "close",
+"function": "_lost_tower_reward",
+"call": "_close_reward",
+"label": "Close the reward window, if there is one",
+"features": [
+"adventure2"
+]
+},
+"lost_tower_reward.back": {
+"kind": "back",
+"wait": 1,
+"function": "_lost_tower_reward",
+"call": "_key_back",
+"label": "Press Back",
+"features": [
+"adventure2"
+]
+},
+"lost_tower_reward.claim_golds": {
+"kind": "claim",
+"note": "it can open a list with Claim buttons",
+"words": [
+"Claim"
+],
+"function": "_lost_tower_reward",
+"call": "_claim_golds",
+"label": "Press every gold \"Claim\" button",
+"features": [
+"adventure2"
+]
+},
+"renegade_treasure.tap_rankings": {
+"kind": "found",
+"wait": 1,
+"words": [
+"Rankings"
+],
+"function": "_renegade_treasure",
+"call": "tap",
+"label": "Open Rankings",
+"features": [
+"adventure2"
+]
+},
+"renegade_treasure.treasures": {
+"kind": "chests",
+"function": "_renegade_treasure",
+"call": "_claim_chests",
+"label": "Tap the treasures and chests that can be claimed",
+"features": [
+"adventure2"
+]
+},
+"wind_minute.tap_found": {
+"kind": "found",
+"wait": 0.5,
+"function": "_wind_minute",
+"call": "tap",
+"label": "Press Skip",
+"features": [
+"adventure2"
+]
+},
+"wind_minute.tap_beast_cancel": {
+"kind": "tap",
+"wait": 1,
+"spot": [
+828,
+725
+],
+"function": "_wind_minute",
+"call": "tap",
+"label": "Tailed Beast reminder: Cancel",
+"features": [
+"adventure2"
+]
+},
+"wind_minute.tap_cancel": {
+"kind": "found",
+"wait": 0.5,
+"fallback": [
+828,
+725
+],
+"words": [
+"Cancel"
+],
+"function": "_wind_minute",
+"call": "tap",
+"label": "\"Continue to exit?\": Cancel",
+"features": [
+"adventure2"
+]
+},
+"wind_minute.tap_continue": {
+"kind": "found",
+"wait": 0.5,
+"fallback": [
+1245,
+513
+],
+"words": [
+"Continue"
+],
+"function": "_wind_minute",
+"call": "tap",
+"label": "Pause menu: Continue",
+"features": [
+"adventure2"
+]
+},
+"wind_minute.tap_1780_1000": {
+"kind": "tap",
+"note": "round Challenge button",
+"wait": 0.5,
+"spot": [
+1780,
+1000
+],
+"function": "_wind_minute",
+"call": "tap",
+"label": "The round Challenge button",
+"features": [
+"adventure2"
+]
+},
+"wind_minute.press_challenge": {
+"kind": "found",
+"wait": 0.5,
+"words": [
+"Challenge"
+],
+"function": "_wind_minute",
+"call": "_tap_line",
+"label": "Line-up: Challenge",
+"features": [
+"adventure2"
+]
+},
+"wind_minute.tap_d_blank": {
+"kind": "tap",
+"wait": 0.5,
+"spot": [
+960,
+1000
+],
+"function": "_wind_minute",
+"call": "tap",
+"label": "Tap the empty spot that closes a window",
+"features": [
+"adventure2"
+]
+},
+"ranked_all.tap_d_blank": {
+"kind": "tap",
+"wait": 0.5,
+"spot": [
+960,
+1000
+],
+"function": "_ranked_all",
+"call": "tap",
+"label": "Close the result",
+"features": [
+"ranked2"
+]
+},
+"ranked_all.tap_ranked_match": {
+"kind": "tap",
+"wait": 0.2,
+"spot": [
+1570,
+805
+],
+"function": "_ranked_all",
+"call": "tap",
+"label": "Press Match",
+"features": [
+"ranked2"
+]
+},
+"ranked_all.skip": {
+"kind": "skip",
+"spot": [
+246,
+891
+],
+"function": "_ranked_all",
+"call": "_skip_asap",
+"label": "Press Skip as soon as it shows",
+"features": [
+"ranked2"
+]
+},
+"ranked_all.back": {
+"kind": "back",
+"wait": 1,
+"function": "_ranked_all",
+"call": "_key_back",
+"label": "Press Back",
+"features": [
+"ranked2"
+]
+},
+"ranked_all.tap_d_blank_2": {
+"kind": "tap",
+"wait": 0.8,
+"spot": [
+960,
+1000
+],
+"function": "_ranked_all",
+"call": "tap",
+"label": "Close the result of the last fight",
+"features": [
+"ranked2"
+]
+},
+"ranked_rewards.tap_rewards": {
+"kind": "found",
+"wait": 1.5,
+"fallback": [
+1170,
+970
+],
+"words": [
+"Rewards"
+],
+"function": "_ranked_rewards",
+"call": "tap",
+"label": "Open Rewards",
+"features": [
+"ranked2"
+]
+},
+"ranked_rewards.claim_golds": {
+"kind": "claim",
+"words": [
+"Claim"
+],
+"function": "_ranked_rewards",
+"call": "_claim_golds",
+"label": "Press every gold \"Claim\" button",
+"features": [
+"ranked2"
+]
+},
+"ranked_rewards.treasures": {
+"kind": "chests",
+"function": "_ranked_rewards",
+"call": "_claim_chests",
+"label": "Tap the treasures and chests that can be claimed",
+"features": [
+"ranked2"
+]
+},
+"ranked_rewards.treasures_2": {
+"kind": "chests",
+"function": "_ranked_rewards",
+"call": "_claim_plain",
+"label": "Tap the treasures and chests that can be claimed",
+"features": [
+"ranked2"
+]
+},
+"ranked2.open_d_ranked": {
+"kind": "open",
+"spot": [
+618,
+860
+],
+"words": [
+"Daily Attempts"
+],
+"wait": 1.5,
+"function": "daily_ranked2",
+"call": "_open",
+"label": "Village: Ranked",
+"features": [
+"ranked2"
+]
+},
+"all.routine_story_config": {
+"kind": "routine",
+"function": "mode_all",
+"call": "run_cycle",
+"label": "Play a tap routine once",
+"features": []
+},
+"all.close_offer": {
+"kind": "offer",
+"function": "mode_all",
+"call": "close_offer_popup",
+"label": "Close the special offer, if it shows",
+"features": []
+},
+"tworld.tap_beast_cancel": {
+"kind": "tap",
+"wait": 2,
+"spot": [
+828,
+725
+],
+"function": "mode_tworld",
+"call": "tap",
+"label": "Tailed Beast reminder: Cancel",
+"features": [
+"tworld"
+]
+},
+"tworld.tap_found": {
+"kind": "found",
+"wait": 2.5,
+"function": "mode_tworld",
+"call": "tap",
+"label": "Select the bonus card",
+"features": [
+"tworld"
+]
+},
+"tworld.tap_tw_refresh": {
+"kind": "tap",
+"wait": 2.5,
+"spot": [
+1767,
+969
+],
+"function": "mode_tworld",
+"call": "tap",
+"label": "Refresh the bonus cards",
+"features": [
+"tworld"
+]
+},
+"tworld.tap_lt_skip": {
+"kind": "tap",
+"wait": 1.5,
+"spot": [
+460,
+895
+],
+"function": "mode_tworld",
+"call": "tap",
+"label": "Press Skip in the fight",
+"features": [
+"tworld"
+]
+},
+"tworld.heroes": {
+"kind": "heroes",
+"points": [
+[
+1327,
+962
+],
+[
+1435,
+973
+],
+[
+1566,
+943
+],
+[
+1682,
+939
+],
+[
+1849,
+929
+]
+],
+"function": "mode_tworld",
+"call": "HeroTapper",
+"label": "Tap the 5 heroes during the fight",
+"features": [
+"tworld"
+]
+},
+"tworld.tap_tw_blank": {
+"kind": "tap",
+"wait": 2,
+"spot": [
+1546,
+560
+],
+"function": "mode_tworld",
+"call": "tap",
+"label": "After a win: tap to leave",
+"features": [
+"tworld"
+]
+},
+"tworld.tap_blood_again": {
+"kind": "tap",
+"wait": 2,
+"spot": [
+939,
+873
+],
+"function": "mode_tworld",
+"call": "tap",
+"label": "After a loss: Challenge Again",
+"features": [
+"tworld"
+]
+},
+"tworld.press_lt_prebattle_challenge": {
+"kind": "tap",
+"spot": [
+1746,
+960
+],
+"function": "mode_tworld",
+"call": "_press",
+"label": "Pre-Battle: Challenge",
+"features": [
+"tworld"
+]
+},
+"tworld.press_tw_challenge": {
+"kind": "tap",
+"spot": [
+990,
+843
+],
+"function": "mode_tworld",
+"call": "_press",
+"label": "Main screen: Challenge",
+"features": [
+"tworld"
+]
+},
+"lost.tap_lt_reminder_checkbox": {
+"kind": "tap",
+"wait": 0.8,
+"spot": [
+805,
+628
+],
+"function": "mode_lost",
+"call": "tap",
+"label": "Reminder: tick \"Don't show again today\"",
+"features": [
+"lost"
+]
+},
+"lost.tap_lt_reminder_confirm": {
+"kind": "tap",
+"wait": 2,
+"spot": [
+1092,
+721
+],
+"function": "mode_lost",
+"call": "tap",
+"label": "Reminder: Confirm",
+"features": [
+"lost"
+]
+},
+"lost.tap_beast_cancel": {
+"kind": "tap",
+"wait": 2,
+"spot": [
+828,
+725
+],
+"function": "mode_lost",
+"call": "tap",
+"label": "Tailed Beast reminder: Cancel",
+"features": [
+"lost"
+]
+},
+"lost.tap_lt_claim_dismiss": {
+"kind": "tap",
+"wait": 2,
+"spot": [
+1746,
+960
+],
+"function": "mode_lost",
+"call": "tap",
+"label": "Close the reward window",
+"features": [
+"lost"
+]
+},
+"lost.tap_lt_skip": {
+"kind": "tap",
+"wait": 1.5,
+"spot": [
+460,
+895
+],
+"function": "mode_lost",
+"call": "tap",
+"label": "Press Skip in the fight",
+"features": [
+"lost"
+]
+},
+"lost.heroes": {
+"kind": "heroes",
+"points": [
+[
+1327,
+962
+],
+[
+1435,
+973
+],
+[
+1566,
+943
+],
+[
+1682,
+939
+],
+[
+1849,
+929
+]
+],
+"function": "mode_lost",
+"call": "HeroTapper",
+"label": "Tap the 5 heroes during the fight",
+"features": [
+"lost"
+]
+},
+"lost.press_lt_prebattle_challenge": {
+"kind": "tap",
+"spot": [
+1746,
+960
+],
+"function": "mode_lost",
+"call": "_press",
+"label": "Pre-Battle: Challenge",
+"features": [
+"lost"
+]
+},
+"lost.press_lt_challenge": {
+"kind": "tap",
+"spot": [
+1578,
+950
+],
+"function": "mode_lost",
+"call": "_press",
+"label": "Lost Tower: Challenge",
+"features": [
+"lost"
+]
+},
+"lost.tap_blood_next": {
+"kind": "tap",
+"wait": 2,
+"spot": [
+1538,
+591
+],
+"function": "mode_lost",
+"call": "tap",
+"label": "After a win: the arrow",
+"features": [
+"lost"
+]
+},
+"lost.tap_blood_again": {
+"kind": "tap",
+"wait": 2,
+"spot": [
+939,
+873
+],
+"function": "mode_lost",
+"call": "tap",
+"label": "After a loss: Challenge Again",
+"features": [
+"lost"
+]
+},
+"blood.tap_application_x": {
+"kind": "tap",
+"wait": 2,
+"spot": [
+1708,
+128
+],
+"function": "mode_blood",
+"call": "tap",
+"label": "Close a dialog with its X",
+"features": [
+"blood"
+]
+},
+"blood.tap_beast_cancel": {
+"kind": "tap",
+"wait": 2,
+"spot": [
+828,
+725
+],
+"function": "mode_blood",
+"call": "tap",
+"label": "\"Disband the team?\": Cancel",
+"features": [
+"blood"
+]
+},
+"blood.tap_beast_cancel_2": {
+"kind": "tap",
+"wait": 1.5,
+"spot": [
+828,
+725
+],
+"function": "mode_blood",
+"call": "tap",
+"label": "Tap a fixed spot",
+"features": [
+"blood"
+]
+},
+"blood.tap_back": {
+"kind": "tap",
+"note": "back to the Blood Clash screen; the normal loop presses Challenge next",
+"wait": 2.5,
+"spot": [
+50,
+45
+],
+"function": "mode_blood",
+"call": "tap",
+"label": "Tap the back arrow, top left",
+"features": [
+"blood"
+]
+},
+"blood.heroes": {
+"kind": "heroes",
+"points": [
+[
+1327,
+962
+],
+[
+1435,
+973
+],
+[
+1566,
+943
+],
+[
+1682,
+939
+],
+[
+1849,
+929
+]
+],
+"function": "mode_blood",
+"call": "HeroTapper",
+"label": "Tap the 5 heroes during the fight",
+"features": [
+"blood"
+]
+},
+"blood.tap_blood_next": {
+"kind": "tap",
+"wait": 2,
+"spot": [
+1538,
+591
+],
+"function": "mode_blood",
+"call": "tap",
+"label": "After a win: the arrow",
+"features": [
+"blood"
+]
+},
+"blood.tap_blood_again": {
+"kind": "tap",
+"wait": 2,
+"spot": [
+939,
+873
+],
+"function": "mode_blood",
+"call": "tap",
+"label": "After a loss: Challenge Again",
+"features": [
+"blood"
+]
+},
+"blood.press_blood_button": {
+"kind": "tap",
+"spot": [
+1760,
+940
+],
+"function": "mode_blood",
+"call": "_press",
+"label": "Press Challenge or Confirm",
+"features": [
+"blood"
+]
+},
+"weekly.tap_offer_x": {
+"kind": "tap",
+"wait": 2,
+"spot": [
+1828,
+333
+],
+"function": "mode_weekly",
+"call": "tap",
+"label": "Close the special offer with its X",
+"features": [
+"weekly"
+]
+},
+"weekly.tap_application_x": {
+"kind": "tap",
+"wait": 2,
+"spot": [
+1708,
+128
+],
+"function": "mode_weekly",
+"call": "tap",
+"label": "Close a dialog with its X",
+"features": [
+"weekly"
+]
+},
+"weekly.tap_beast_cancel": {
+"kind": "tap",
+"wait": 2,
+"spot": [
+828,
+725
+],
+"function": "mode_weekly",
+"call": "tap",
+"label": "\"Disband the team?\": Cancel",
+"features": [
+"weekly"
+]
+},
+"weekly.routine_weekly_hero_config": {
+"kind": "routine",
+"function": "mode_weekly",
+"call": "run_cycle",
+"label": "Tap the heroes during the fight",
+"features": [
+"weekly"
+]
+},
+"weekly.tap_weekly_next": {
+"kind": "tap",
+"wait": 2,
+"spot": [
+1454,
+586
+],
+"function": "mode_weekly",
+"call": "tap",
+"label": "After a win: the arrow",
+"features": [
+"weekly"
+]
+},
+"weekly.tap_weekly_click_out": {
+"kind": "tap",
+"wait": 2,
+"spot": [
+250,
+650
+],
+"function": "mode_weekly",
+"call": "tap",
+"label": "After a loss: tap to leave",
+"features": [
+"weekly"
+]
+},
+"weekly.press_weekly_tap": {
+"kind": "tap",
+"spot": [
+1766,
+962
+],
+"function": "mode_weekly",
+"call": "_press",
+"label": "Press Challenge or Confirm",
+"features": [
+"weekly"
+]
+},
+"weekly.tap_weekly_click_out_2": {
+"kind": "tap",
+"wait": 2,
+"spot": [
+250,
+650
+],
+"function": "mode_weekly",
+"call": "tap",
+"label": "Unknown screen for 20 s: tap once to leave",
+"features": [
+"weekly"
+]
+},
+"story.routine_story_config": {
+"kind": "routine",
+"function": "mode_story",
+"call": "run_cycle",
+"label": "Play the tap routine \"story\" once",
+"features": [
+"story"
+]
+},
+"story.close_offer": {
+"kind": "offer",
+"function": "mode_story",
+"call": "close_offer_popup",
+"label": "Close the special offer, if it shows",
+"features": [
+"story"
+]
+},
+"click.routine_own": {
+"kind": "routine",
+"function": "mode_click",
+"call": "run_cycle",
+"label": "Play a tap routine once",
+"features": []
+},
+"popup_test.tap_offer_x": {
+"kind": "tap",
+"wait": 2.5,
+"spot": [
+1828,
+333
+],
+"function": "mode_popup_test",
+"call": "tap",
+"label": "Close the special offer with its X",
+"features": []
+},
+"tower.close_offer": {
+"kind": "offer",
+"function": "mode_tower",
+"call": "close_offer_popup",
+"label": "Close the special offer, if it shows",
+"features": [
+"tower"
+]
+},
+"tower.routine_tower_config": {
+"kind": "routine",
+"function": "mode_tower",
+"call": "run_cycle",
+"label": "Play the tap routine \"infinity\" once",
+"features": [
+"tower"
+]
+}
+}
+}
