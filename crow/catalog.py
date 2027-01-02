@@ -120,6 +120,9 @@ ERRORS = {
     "wrong_screen": ("The game is on another screen", "Open the screen you recorded on, then run it again. If the screen just looks different today, turn off the screen check for this routine."),
     "gem_drop": ("Stopped: gems dropped too much", "Look in the game what was bought. You set this limit in Settings > Gems and gold."),
     "game_not_ready": ("The game did not finish loading", "Open the game yourself, go to the village, then run it again."),
+    "game_left": ("The game kept going to the background", "Tachi stopped so that it taps nothing outside the game. Open the game, close other apps in MuMu, then run it again."),
+    "game_gone": ("The game could not be opened", "Open the game in MuMu yourself, go to the village, then run it again."),
+    "game_closed": ("The game closed during a fight", "Open the game again and go to the screen this starts from, then run it again."),
     "no_touch": ("Taps cannot be recorded here", "Restart MuMu and try again. You can also add the taps by hand."),
     "crash": ("Something unexpected went wrong", "Press Report a problem and send the file to Jman."),
 }

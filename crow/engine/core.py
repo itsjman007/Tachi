@@ -103,6 +103,9 @@ class Hooks:
     def tapped(self, x, y): pass                    # a tap is about to be sent
     def begin(self, name): pass                     # inside a part of the dailies, before / after its own play
     def finish(self, name): pass
+    def lost(self, every=0.0): return False         # True = another app was in front, so this press is left out
+    def back(self, wait): return False              # True = the app did what the Back button is for
+    def at_home(self, img, lines): return False     # a second way to know the village
 
 
 H = Hooks()
@@ -281,6 +284,8 @@ def adb(*args):
     H.check()
     if args[:2] == ("shell", "input"):              # something is pressed: what was seen before does not count any more
         _SPEED["ready"], _SPEED["home"] = None, 0.0
+        if H.lost():
+            return subprocess.CompletedProcess(args, 0, "", "")
     return _adb_run([ADB, "-s", DEVICE, *args], text=True)
 
 
@@ -472,6 +477,7 @@ def screenshot():
     ready, _SPEED["ready"] = _SPEED["ready"], None
     if ready and time.time() - ready[1] < 0.2:
         return ready[0]
+    H.lost(1.0)
     _SPEED["last"] = img = _capture()
     return img
 
@@ -1380,6 +1386,8 @@ def _stuck(name, msg):
 
 
 def _key_back(wait=1.2):
+    if H.back(wait):
+        return
     adb("shell", "input", "keyevent", "4")      # Android back = the game's back arrow / closes a dialog
     _settle(wait)
 
@@ -1599,7 +1607,7 @@ def go_home():
             c = _find(lines, "Confirm")             # "next challenge will start from floor N. Continue to exit?" (leave fight)
             _act("go_home.tap_confirm", tap, (c["x"] + c["w"] // 2, c["y"] + c["h"] // 2) if c else (1090, 720), 1.5)
             continue
-        if _at_home(lines):
+        if _at_home(lines) or H.at_home(img, lines):
             time.sleep(0.4 if _SPEED["on"] else 1)
             _SPEED["home"] = time.time()             # the first tap right after arriving is sometimes ignored (_open retries)
             return True

@@ -58,7 +58,7 @@ class Worker:
         self.p = system.paths(self.account["id"])
         self.clock = hooks.Clock()
         self.state = hooks.State(self.p["state"], lambda: settings.game_day(self.play))
-        self.hooks = core.H = hooks.make(core, self.play, self.state, out, self.clock, self.account.get("edits"))
+        self.hooks = core.H = hooks.make(core, self.play, self.state, out, self.clock, self.account.get("edits"), job.get("package") or "com.sage.path")
         self.clock.check = self.hooks.check
         self.stop_recording = threading.Event()
         self.record = None
@@ -178,23 +178,13 @@ class Worker:
                 break
         else:
             raise core.EngineError("not_connected", "MuMu did not finish starting within 3 minutes.")
-        package = self.job.get("package") or "com.sage.path"
-        if system.game_package(core.ADB, device) == package:
+        game = self.hooks.front
+        if system.game_package(core.ADB, device) == game.package:
             return
         self.out("opening", text="Opening the game")
-        system.adb(core.ADB, device, "shell", f"monkey -p {package} -c android.intent.category.LAUNCHER 1")
+        system.adb(core.ADB, device, "shell", f"monkey -p {game.package} -c android.intent.category.LAUNCHER 1")
         core.connect()
-        end, pressed = self.clock.time() + 300, 0
-        while self.clock.time() < end:              # only buttons whose words say that they start the game
-            self.clock.sleep(4)
-            img, lines = core._read()
-            if core._at_home(lines) or core._field_screen(lines):
-                return
-            start = next((l for w in ("Tap to Start", "Touch to Start", "Start Game", "Enter Game", "Tap to Enter") for l in [core._find(lines, w)] if l), None)
-            if start and pressed < 5:
-                pressed += 1
-                core._tap_line(start)
-        raise core.EngineError("game_not_ready", "The game did not reach the village within 5 minutes.")
+        game.village()
 
     # ---- first start: is everything there?
     def probe(self):

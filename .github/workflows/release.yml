@@ -9,8 +9,8 @@ jobs:
   release:
     runs-on: windows-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.15"
       - name: Tag and version must be the same
@@ -30,6 +30,6 @@ jobs:
         run: |
           $v = $env:GITHUB_REF_NAME.TrimStart("v")
           gh release view $env:GITHUB_REF_NAME *> $null
-          if ($LASTEXITCODE) { gh release create $env:GITHUB_REF_NAME --title "Tachi $v" --generate-notes }      # made on the website: it is there already
+          if ($LASTEXITCODE) { gh release create $env:GITHUB_REF_NAME --title "Tachi $v" --notes-file docs/RELEASE_NOTES.md }      # made on the website: it is there already
           gh release upload $env:GITHUB_REF_NAME "installer/Tachi-Setup-$v.exe" installer/checksums.txt --clobber
           exit $LASTEXITCODE

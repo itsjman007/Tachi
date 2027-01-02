@@ -8,7 +8,7 @@ import threading
 import time as real
 
 from .. import settings
-from . import edits
+from . import edits, front
 
 
 class Cancelled(BaseException):
@@ -88,10 +88,11 @@ UNKNOWN = 500           # gems that must be free for something whose price is no
 SWITCH = {"Market": "gems_market", "Path of Trials offer": "gems_trials", "Sweep All": "gems_sweep", "Lovebird": "gems_lovebird", "Quick Autoplay": "gems_quickauto"}
 
 
-def make(core, play, state, out, clock, changes=None):
+def make(core, play, state, out, clock, changes=None, package="com.sage.path"):
     """The hooks object for core.H."""
 
     player = edits.Player(core, changes or {}, edits.load_actions(), clock)
+    game = front.Front(core, clock, package)
 
     class AppHooks(core.Hooks):
         def __init__(self):
@@ -158,6 +159,14 @@ def make(core, play, state, out, clock, changes=None):
 
         # ---- the player's own clicks
         act, order, tapped, whole, try_steps = map(staticmethod, (player.act, player.order, player.tapped, player.whole, player.steps))
+
+        # ---- staying in the game
+        front = game
+        lost, at_home = map(staticmethod, (game.lost, game.at_home))
+
+        def back(self, wait):
+            game.back(wait)
+            return True
 
         def begin(self, name):
             player.whole(name, "start")

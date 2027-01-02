@@ -37,7 +37,7 @@ def play(monkeypatch):
     def make(changes, lines=()):
         screen[:] = lines
         p = edits.Player(core, changes, DATA, Clock())
-        core.H = types.SimpleNamespace(act=p.act, order=p.order, tapped=p.tapped, check=lambda: None)
+        core.H = types.SimpleNamespace(act=p.act, order=p.order, tapped=p.tapped, check=lambda: None, lost=lambda every=0: False, back=lambda wait: False)
         return p, did
     yield make
     core.H = old

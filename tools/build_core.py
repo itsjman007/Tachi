@@ -52,6 +52,9 @@ class Hooks:
     def tapped(self, x, y): pass                    # a tap is about to be sent
     def begin(self, name): pass                     # inside a part of the dailies, before / after its own play
     def finish(self, name): pass
+    def lost(self, every=0.0): return False         # True = another app was in front, so this press is left out
+    def back(self, wait): return False              # True = the app did what the Back button is for
+    def at_home(self, img, lines): return False     # a second way to know the village
 
 
 H = Hooks()
@@ -107,8 +110,11 @@ edit("_adb_run",
      ("capture_output=True, timeout", "capture_output=True, creationflags=NO_WINDOW, timeout"),
      ("        os._exit(2)                          # also stops helper threads\n",
       '        _fail("mumu_silent", f"MuMu gave no answer for {ADB_TIMEOUT} seconds.")\n'))
-edit("adb", ("    if args[:2] == (\"shell\", \"input\"):", "    H.check()\n    if args[:2] == (\"shell\", \"input\"):"))
-edit("screenshot", ("    _guard_check()\n", "    H.check()\n    _guard_check()\n"))
+edit("adb", ("    if args[:2] == (\"shell\", \"input\"):", "    H.check()\n    if args[:2] == (\"shell\", \"input\"):"),
+     ("    return _adb_run(", "        if H.lost():\n            return subprocess.CompletedProcess(args, 0, \"\", \"\")\n    return _adb_run("))
+edit("screenshot", ("    _guard_check()\n", "    H.check()\n    _guard_check()\n"), ("    _SPEED[\"last\"] = img = _capture()\n", "    H.lost(1.0)\n    _SPEED[\"last\"] = img = _capture()\n"))
+edit("_key_back", ("    adb(", "    if H.back(wait):\n        return\n    adb("))
+edit("go_home", ("        if _at_home(lines):\n", "        if _at_home(lines) or H.at_home(img, lines):\n"))
 edit("_ocr_reader", ("stderr=subprocess.DEVNULL)", "stderr=subprocess.DEVNULL, creationflags=NO_WINDOW)"))
 edit("ocr_lines", ("capture_output=True, timeout=60)", "capture_output=True, creationflags=NO_WINDOW, timeout=60)"))
 edit(None,
